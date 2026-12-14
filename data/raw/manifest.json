@@ -1,0 +1,28 @@
+{
+  "description": "Frozen official source responses for the 2024-2025 heating-season analysis",
+  "period": {
+    "start": "2024-10-01",
+    "end": "2025-04-30"
+  },
+  "nyc_filter": "created_date >= '2024-10-01T00:00:00' AND created_date < '2025-05-01T00:00:00' AND complaint_type='HEAT/HOT WATER'",
+  "sources": {
+    "nyc_daily": {
+      "file": "data/raw/nyc311-daily-borough.json",
+      "request_url": "https://data.cityofnewyork.us/resource/erm2-nwe9.json?%24select=date_trunc_ymd%28created_date%29%20as%20day%2C%20borough%2C%20count%28distinct%20unique_key%29%20as%20complaints&%24where=created_date%20%3E%3D%20%272024-10-01T00%3A00%3A00%27%20AND%20created_date%20%3C%20%272025-05-01T00%3A00%3A00%27%20AND%20complaint_type%3D%27HEAT%2FHOT%20WATER%27&%24group=day%2C%20borough&%24order=day%2C%20borough&%24limit=10000",
+      "retrieved_utc": "2026-12-13T05:38:23Z",
+      "sha256": "1677650694b4150e7c8dcc127f2cfcf4d57365a713fbad6ac0dd6baa42ca4c29"
+    },
+    "nyc_total": {
+      "file": "data/raw/nyc311-total.json",
+      "request_url": "https://data.cityofnewyork.us/resource/erm2-nwe9.json?%24select=count%28distinct%20unique_key%29%20as%20total_requests&%24where=created_date%20%3E%3D%20%272024-10-01T00%3A00%3A00%27%20AND%20created_date%20%3C%20%272025-05-01T00%3A00%3A00%27%20AND%20complaint_type%3D%27HEAT%2FHOT%20WATER%27",
+      "retrieved_utc": "2026-12-13T05:38:23Z",
+      "sha256": "d26ed8371ad72ad1934151038f43ac950b2565f32a08327b33c27c186452fc8d"
+    },
+    "noaa_weather": {
+      "file": "data/raw/noaa-central-park.csv",
+      "request_url": "https://www.ncei.noaa.gov/access/services/data/v1?dataset=daily-summaries&stations=USW00094728&startDate=2024-10-01&endDate=2025-04-30&dataTypes=TMAX%2CTMIN&units=metric&format=csv&includeAttributes=true&includeStationName=true",
+      "retrieved_utc": "2026-12-13T05:38:23Z",
+      "sha256": "4f45c0811758ce225278b472c1efb59cf2169fca1271039a2c5774bbaefcd1bd"
+    }
+  }
+}

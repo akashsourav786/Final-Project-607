@@ -1,0 +1,8 @@
+check,value
+Expected calendar days,212
+Observed weather dates,212
+Days with complete temperatures,212
+Missing temperature days,0
+311 source groups,1059
+Reconciled 311 requests,272964
+Requests with unspecified borough,0

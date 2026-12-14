@@ -1,0 +1,1059 @@
+[{"day":"2024-10-01T00:00:00.000","borough":"BRONX","complaints":"62"}
+,{"day":"2024-10-01T00:00:00.000","borough":"BROOKLYN","complaints":"38"}
+,{"day":"2024-10-01T00:00:00.000","borough":"MANHATTAN","complaints":"44"}
+,{"day":"2024-10-01T00:00:00.000","borough":"QUEENS","complaints":"30"}
+,{"day":"2024-10-01T00:00:00.000","borough":"STATEN ISLAND","complaints":"5"}
+,{"day":"2024-10-02T00:00:00.000","borough":"BRONX","complaints":"51"}
+,{"day":"2024-10-02T00:00:00.000","borough":"BROOKLYN","complaints":"46"}
+,{"day":"2024-10-02T00:00:00.000","borough":"MANHATTAN","complaints":"57"}
+,{"day":"2024-10-02T00:00:00.000","borough":"QUEENS","complaints":"25"}
+,{"day":"2024-10-02T00:00:00.000","borough":"STATEN ISLAND","complaints":"2"}
+,{"day":"2024-10-03T00:00:00.000","borough":"BRONX","complaints":"64"}
+,{"day":"2024-10-03T00:00:00.000","borough":"BROOKLYN","complaints":"30"}
+,{"day":"2024-10-03T00:00:00.000","borough":"MANHATTAN","complaints":"32"}
+,{"day":"2024-10-03T00:00:00.000","borough":"QUEENS","complaints":"23"}
+,{"day":"2024-10-04T00:00:00.000","borough":"BRONX","complaints":"63"}
+,{"day":"2024-10-04T00:00:00.000","borough":"BROOKLYN","complaints":"32"}
+,{"day":"2024-10-04T00:00:00.000","borough":"MANHATTAN","complaints":"38"}
+,{"day":"2024-10-04T00:00:00.000","borough":"QUEENS","complaints":"28"}
+,{"day":"2024-10-04T00:00:00.000","borough":"STATEN ISLAND","complaints":"1"}
+,{"day":"2024-10-05T00:00:00.000","borough":"BRONX","complaints":"36"}
+,{"day":"2024-10-05T00:00:00.000","borough":"BROOKLYN","complaints":"26"}
+,{"day":"2024-10-05T00:00:00.000","borough":"MANHATTAN","complaints":"29"}
+,{"day":"2024-10-05T00:00:00.000","borough":"QUEENS","complaints":"21"}
+,{"day":"2024-10-05T00:00:00.000","borough":"STATEN ISLAND","complaints":"2"}
+,{"day":"2024-10-06T00:00:00.000","borough":"BRONX","complaints":"66"}
+,{"day":"2024-10-06T00:00:00.000","borough":"BROOKLYN","complaints":"22"}
+,{"day":"2024-10-06T00:00:00.000","borough":"MANHATTAN","complaints":"35"}
+,{"day":"2024-10-06T00:00:00.000","borough":"QUEENS","complaints":"15"}
+,{"day":"2024-10-06T00:00:00.000","borough":"STATEN ISLAND","complaints":"4"}
+,{"day":"2024-10-07T00:00:00.000","borough":"BRONX","complaints":"77"}
+,{"day":"2024-10-07T00:00:00.000","borough":"BROOKLYN","complaints":"48"}
+,{"day":"2024-10-07T00:00:00.000","borough":"MANHATTAN","complaints":"38"}
+,{"day":"2024-10-07T00:00:00.000","borough":"QUEENS","complaints":"18"}
+,{"day":"2024-10-07T00:00:00.000","borough":"STATEN ISLAND","complaints":"4"}
+,{"day":"2024-10-08T00:00:00.000","borough":"BRONX","complaints":"97"}
+,{"day":"2024-10-08T00:00:00.000","borough":"BROOKLYN","complaints":"59"}
+,{"day":"2024-10-08T00:00:00.000","borough":"MANHATTAN","complaints":"75"}
+,{"day":"2024-10-08T00:00:00.000","borough":"QUEENS","complaints":"42"}
+,{"day":"2024-10-08T00:00:00.000","borough":"STATEN ISLAND","complaints":"4"}
+,{"day":"2024-10-09T00:00:00.000","borough":"BRONX","complaints":"101"}
+,{"day":"2024-10-09T00:00:00.000","borough":"BROOKLYN","complaints":"80"}
+,{"day":"2024-10-09T00:00:00.000","borough":"MANHATTAN","complaints":"88"}
+,{"day":"2024-10-09T00:00:00.000","borough":"QUEENS","complaints":"48"}
+,{"day":"2024-10-09T00:00:00.000","borough":"STATEN ISLAND","complaints":"1"}
+,{"day":"2024-10-10T00:00:00.000","borough":"BRONX","complaints":"227"}
+,{"day":"2024-10-10T00:00:00.000","borough":"BROOKLYN","complaints":"297"}
+,{"day":"2024-10-10T00:00:00.000","borough":"MANHATTAN","complaints":"213"}
+,{"day":"2024-10-10T00:00:00.000","borough":"QUEENS","complaints":"109"}
+,{"day":"2024-10-10T00:00:00.000","borough":"STATEN ISLAND","complaints":"7"}
+,{"day":"2024-10-11T00:00:00.000","borough":"BRONX","complaints":"221"}
+,{"day":"2024-10-11T00:00:00.000","borough":"BROOKLYN","complaints":"231"}
+,{"day":"2024-10-11T00:00:00.000","borough":"MANHATTAN","complaints":"257"}
+,{"day":"2024-10-11T00:00:00.000","borough":"QUEENS","complaints":"137"}
+,{"day":"2024-10-11T00:00:00.000","borough":"STATEN ISLAND","complaints":"10"}
+,{"day":"2024-10-12T00:00:00.000","borough":"BRONX","complaints":"94"}
+,{"day":"2024-10-12T00:00:00.000","borough":"BROOKLYN","complaints":"63"}
+,{"day":"2024-10-12T00:00:00.000","borough":"MANHATTAN","complaints":"85"}
+,{"day":"2024-10-12T00:00:00.000","borough":"QUEENS","complaints":"37"}
+,{"day":"2024-10-12T00:00:00.000","borough":"STATEN ISLAND","complaints":"9"}
+,{"day":"2024-10-13T00:00:00.000","borough":"BRONX","complaints":"94"}
+,{"day":"2024-10-13T00:00:00.000","borough":"BROOKLYN","complaints":"58"}
+,{"day":"2024-10-13T00:00:00.000","borough":"MANHATTAN","complaints":"88"}
+,{"day":"2024-10-13T00:00:00.000","borough":"QUEENS","complaints":"31"}
+,{"day":"2024-10-13T00:00:00.000","borough":"STATEN ISLAND","complaints":"2"}
+,{"day":"2024-10-14T00:00:00.000","borough":"BRONX","complaints":"263"}
+,{"day":"2024-10-14T00:00:00.000","borough":"BROOKLYN","complaints":"199"}
+,{"day":"2024-10-14T00:00:00.000","borough":"MANHATTAN","complaints":"282"}
+,{"day":"2024-10-14T00:00:00.000","borough":"QUEENS","complaints":"100"}
+,{"day":"2024-10-14T00:00:00.000","borough":"STATEN ISLAND","complaints":"5"}
+,{"day":"2024-10-15T00:00:00.000","borough":"BRONX","complaints":"678"}
+,{"day":"2024-10-15T00:00:00.000","borough":"BROOKLYN","complaints":"596"}
+,{"day":"2024-10-15T00:00:00.000","borough":"MANHATTAN","complaints":"585"}
+,{"day":"2024-10-15T00:00:00.000","borough":"QUEENS","complaints":"255"}
+,{"day":"2024-10-15T00:00:00.000","borough":"STATEN ISLAND","complaints":"14"}
+,{"day":"2024-10-16T00:00:00.000","borough":"BRONX","complaints":"813"}
+,{"day":"2024-10-16T00:00:00.000","borough":"BROOKLYN","complaints":"644"}
+,{"day":"2024-10-16T00:00:00.000","borough":"MANHATTAN","complaints":"547"}
+,{"day":"2024-10-16T00:00:00.000","borough":"QUEENS","complaints":"308"}
+,{"day":"2024-10-16T00:00:00.000","borough":"STATEN ISLAND","complaints":"21"}
+,{"day":"2024-10-17T00:00:00.000","borough":"BRONX","complaints":"689"}
+,{"day":"2024-10-17T00:00:00.000","borough":"BROOKLYN","complaints":"589"}
+,{"day":"2024-10-17T00:00:00.000","borough":"MANHATTAN","complaints":"484"}
+,{"day":"2024-10-17T00:00:00.000","borough":"QUEENS","complaints":"254"}
+,{"day":"2024-10-17T00:00:00.000","borough":"STATEN ISLAND","complaints":"8"}
+,{"day":"2024-10-18T00:00:00.000","borough":"BRONX","complaints":"391"}
+,{"day":"2024-10-18T00:00:00.000","borough":"BROOKLYN","complaints":"339"}
+,{"day":"2024-10-18T00:00:00.000","borough":"MANHATTAN","complaints":"293"}
+,{"day":"2024-10-18T00:00:00.000","borough":"QUEENS","complaints":"140"}
+,{"day":"2024-10-18T00:00:00.000","borough":"STATEN ISLAND","complaints":"13"}
+,{"day":"2024-10-19T00:00:00.000","borough":"BRONX","complaints":"201"}
+,{"day":"2024-10-19T00:00:00.000","borough":"BROOKLYN","complaints":"158"}
+,{"day":"2024-10-19T00:00:00.000","borough":"MANHATTAN","complaints":"157"}
+,{"day":"2024-10-19T00:00:00.000","borough":"QUEENS","complaints":"78"}
+,{"day":"2024-10-19T00:00:00.000","borough":"STATEN ISLAND","complaints":"3"}
+,{"day":"2024-10-20T00:00:00.000","borough":"BRONX","complaints":"106"}
+,{"day":"2024-10-20T00:00:00.000","borough":"BROOKLYN","complaints":"83"}
+,{"day":"2024-10-20T00:00:00.000","borough":"MANHATTAN","complaints":"126"}
+,{"day":"2024-10-20T00:00:00.000","borough":"QUEENS","complaints":"38"}
+,{"day":"2024-10-20T00:00:00.000","borough":"STATEN ISLAND","complaints":"6"}
+,{"day":"2024-10-21T00:00:00.000","borough":"BRONX","complaints":"120"}
+,{"day":"2024-10-21T00:00:00.000","borough":"BROOKLYN","complaints":"81"}
+,{"day":"2024-10-21T00:00:00.000","borough":"MANHATTAN","complaints":"84"}
+,{"day":"2024-10-21T00:00:00.000","borough":"QUEENS","complaints":"49"}
+,{"day":"2024-10-21T00:00:00.000","borough":"STATEN ISLAND","complaints":"3"}
+,{"day":"2024-10-22T00:00:00.000","borough":"BRONX","complaints":"91"}
+,{"day":"2024-10-22T00:00:00.000","borough":"BROOKLYN","complaints":"50"}
+,{"day":"2024-10-22T00:00:00.000","borough":"MANHATTAN","complaints":"49"}
+,{"day":"2024-10-22T00:00:00.000","borough":"QUEENS","complaints":"34"}
+,{"day":"2024-10-22T00:00:00.000","borough":"STATEN ISLAND","complaints":"2"}
+,{"day":"2024-10-23T00:00:00.000","borough":"BRONX","complaints":"75"}
+,{"day":"2024-10-23T00:00:00.000","borough":"BROOKLYN","complaints":"52"}
+,{"day":"2024-10-23T00:00:00.000","borough":"MANHATTAN","complaints":"56"}
+,{"day":"2024-10-23T00:00:00.000","borough":"QUEENS","complaints":"20"}
+,{"day":"2024-10-23T00:00:00.000","borough":"STATEN ISLAND","complaints":"2"}
+,{"day":"2024-10-24T00:00:00.000","borough":"BRONX","complaints":"80"}
+,{"day":"2024-10-24T00:00:00.000","borough":"BROOKLYN","complaints":"66"}
+,{"day":"2024-10-24T00:00:00.000","borough":"MANHATTAN","complaints":"52"}
+,{"day":"2024-10-24T00:00:00.000","borough":"QUEENS","complaints":"32"}
+,{"day":"2024-10-24T00:00:00.000","borough":"STATEN ISLAND","complaints":"2"}
+,{"day":"2024-10-25T00:00:00.000","borough":"BRONX","complaints":"192"}
+,{"day":"2024-10-25T00:00:00.000","borough":"BROOKLYN","complaints":"203"}
+,{"day":"2024-10-25T00:00:00.000","borough":"MANHATTAN","complaints":"156"}
+,{"day":"2024-10-25T00:00:00.000","borough":"QUEENS","complaints":"65"}
+,{"day":"2024-10-25T00:00:00.000","borough":"STATEN ISLAND","complaints":"11"}
+,{"day":"2024-10-26T00:00:00.000","borough":"BRONX","complaints":"182"}
+,{"day":"2024-10-26T00:00:00.000","borough":"BROOKLYN","complaints":"192"}
+,{"day":"2024-10-26T00:00:00.000","borough":"MANHATTAN","complaints":"159"}
+,{"day":"2024-10-26T00:00:00.000","borough":"QUEENS","complaints":"87"}
+,{"day":"2024-10-26T00:00:00.000","borough":"STATEN ISLAND","complaints":"7"}
+,{"day":"2024-10-27T00:00:00.000","borough":"BRONX","complaints":"403"}
+,{"day":"2024-10-27T00:00:00.000","borough":"BROOKLYN","complaints":"384"}
+,{"day":"2024-10-27T00:00:00.000","borough":"MANHATTAN","complaints":"326"}
+,{"day":"2024-10-27T00:00:00.000","borough":"QUEENS","complaints":"140"}
+,{"day":"2024-10-27T00:00:00.000","borough":"STATEN ISLAND","complaints":"12"}
+,{"day":"2024-10-28T00:00:00.000","borough":"BRONX","complaints":"437"}
+,{"day":"2024-10-28T00:00:00.000","borough":"BROOKLYN","complaints":"446"}
+,{"day":"2024-10-28T00:00:00.000","borough":"MANHATTAN","complaints":"338"}
+,{"day":"2024-10-28T00:00:00.000","borough":"QUEENS","complaints":"185"}
+,{"day":"2024-10-28T00:00:00.000","borough":"STATEN ISLAND","complaints":"10"}
+,{"day":"2024-10-29T00:00:00.000","borough":"BRONX","complaints":"244"}
+,{"day":"2024-10-29T00:00:00.000","borough":"BROOKLYN","complaints":"242"}
+,{"day":"2024-10-29T00:00:00.000","borough":"MANHATTAN","complaints":"184"}
+,{"day":"2024-10-29T00:00:00.000","borough":"QUEENS","complaints":"103"}
+,{"day":"2024-10-29T00:00:00.000","borough":"STATEN ISLAND","complaints":"10"}
+,{"day":"2024-10-30T00:00:00.000","borough":"BRONX","complaints":"84"}
+,{"day":"2024-10-30T00:00:00.000","borough":"BROOKLYN","complaints":"86"}
+,{"day":"2024-10-30T00:00:00.000","borough":"MANHATTAN","complaints":"74"}
+,{"day":"2024-10-30T00:00:00.000","borough":"QUEENS","complaints":"46"}
+,{"day":"2024-10-30T00:00:00.000","borough":"STATEN ISLAND","complaints":"7"}
+,{"day":"2024-10-31T00:00:00.000","borough":"BRONX","complaints":"53"}
+,{"day":"2024-10-31T00:00:00.000","borough":"BROOKLYN","complaints":"43"}
+,{"day":"2024-10-31T00:00:00.000","borough":"MANHATTAN","complaints":"61"}
+,{"day":"2024-10-31T00:00:00.000","borough":"QUEENS","complaints":"34"}
+,{"day":"2024-10-31T00:00:00.000","borough":"STATEN ISLAND","complaints":"1"}
+,{"day":"2024-11-01T00:00:00.000","borough":"BRONX","complaints":"37"}
+,{"day":"2024-11-01T00:00:00.000","borough":"BROOKLYN","complaints":"45"}
+,{"day":"2024-11-01T00:00:00.000","borough":"MANHATTAN","complaints":"42"}
+,{"day":"2024-11-01T00:00:00.000","borough":"QUEENS","complaints":"18"}
+,{"day":"2024-11-01T00:00:00.000","borough":"STATEN ISLAND","complaints":"2"}
+,{"day":"2024-11-02T00:00:00.000","borough":"BRONX","complaints":"181"}
+,{"day":"2024-11-02T00:00:00.000","borough":"BROOKLYN","complaints":"170"}
+,{"day":"2024-11-02T00:00:00.000","borough":"MANHATTAN","complaints":"136"}
+,{"day":"2024-11-02T00:00:00.000","borough":"QUEENS","complaints":"52"}
+,{"day":"2024-11-02T00:00:00.000","borough":"STATEN ISLAND","complaints":"10"}
+,{"day":"2024-11-03T00:00:00.000","borough":"BRONX","complaints":"614"}
+,{"day":"2024-11-03T00:00:00.000","borough":"BROOKLYN","complaints":"548"}
+,{"day":"2024-11-03T00:00:00.000","borough":"MANHATTAN","complaints":"413"}
+,{"day":"2024-11-03T00:00:00.000","borough":"QUEENS","complaints":"254"}
+,{"day":"2024-11-03T00:00:00.000","borough":"STATEN ISLAND","complaints":"21"}
+,{"day":"2024-11-04T00:00:00.000","borough":"BRONX","complaints":"547"}
+,{"day":"2024-11-04T00:00:00.000","borough":"BROOKLYN","complaints":"399"}
+,{"day":"2024-11-04T00:00:00.000","borough":"MANHATTAN","complaints":"336"}
+,{"day":"2024-11-04T00:00:00.000","borough":"QUEENS","complaints":"210"}
+,{"day":"2024-11-04T00:00:00.000","borough":"STATEN ISLAND","complaints":"8"}
+,{"day":"2024-11-05T00:00:00.000","borough":"BRONX","complaints":"187"}
+,{"day":"2024-11-05T00:00:00.000","borough":"BROOKLYN","complaints":"116"}
+,{"day":"2024-11-05T00:00:00.000","borough":"MANHATTAN","complaints":"113"}
+,{"day":"2024-11-05T00:00:00.000","borough":"QUEENS","complaints":"59"}
+,{"day":"2024-11-05T00:00:00.000","borough":"STATEN ISLAND","complaints":"8"}
+,{"day":"2024-11-06T00:00:00.000","borough":"BRONX","complaints":"66"}
+,{"day":"2024-11-06T00:00:00.000","borough":"BROOKLYN","complaints":"61"}
+,{"day":"2024-11-06T00:00:00.000","borough":"MANHATTAN","complaints":"44"}
+,{"day":"2024-11-06T00:00:00.000","borough":"QUEENS","complaints":"26"}
+,{"day":"2024-11-06T00:00:00.000","borough":"STATEN ISLAND","complaints":"12"}
+,{"day":"2024-11-07T00:00:00.000","borough":"BRONX","complaints":"57"}
+,{"day":"2024-11-07T00:00:00.000","borough":"BROOKLYN","complaints":"42"}
+,{"day":"2024-11-07T00:00:00.000","borough":"MANHATTAN","complaints":"56"}
+,{"day":"2024-11-07T00:00:00.000","borough":"QUEENS","complaints":"26"}
+,{"day":"2024-11-07T00:00:00.000","borough":"STATEN ISLAND","complaints":"8"}
+,{"day":"2024-11-08T00:00:00.000","borough":"BRONX","complaints":"159"}
+,{"day":"2024-11-08T00:00:00.000","borough":"BROOKLYN","complaints":"126"}
+,{"day":"2024-11-08T00:00:00.000","borough":"MANHATTAN","complaints":"114"}
+,{"day":"2024-11-08T00:00:00.000","borough":"QUEENS","complaints":"59"}
+,{"day":"2024-11-08T00:00:00.000","borough":"STATEN ISLAND","complaints":"9"}
+,{"day":"2024-11-09T00:00:00.000","borough":"BRONX","complaints":"543"}
+,{"day":"2024-11-09T00:00:00.000","borough":"BROOKLYN","complaints":"417"}
+,{"day":"2024-11-09T00:00:00.000","borough":"MANHATTAN","complaints":"381"}
+,{"day":"2024-11-09T00:00:00.000","borough":"QUEENS","complaints":"220"}
+,{"day":"2024-11-09T00:00:00.000","borough":"STATEN ISLAND","complaints":"18"}
+,{"day":"2024-11-10T00:00:00.000","borough":"BRONX","complaints":"502"}
+,{"day":"2024-11-10T00:00:00.000","borough":"BROOKLYN","complaints":"349"}
+,{"day":"2024-11-10T00:00:00.000","borough":"MANHATTAN","complaints":"300"}
+,{"day":"2024-11-10T00:00:00.000","borough":"QUEENS","complaints":"175"}
+,{"day":"2024-11-10T00:00:00.000","borough":"STATEN ISLAND","complaints":"11"}
+,{"day":"2024-11-11T00:00:00.000","borough":"BRONX","complaints":"221"}
+,{"day":"2024-11-11T00:00:00.000","borough":"BROOKLYN","complaints":"192"}
+,{"day":"2024-11-11T00:00:00.000","borough":"MANHATTAN","complaints":"167"}
+,{"day":"2024-11-11T00:00:00.000","borough":"QUEENS","complaints":"80"}
+,{"day":"2024-11-11T00:00:00.000","borough":"STATEN ISLAND","complaints":"2"}
+,{"day":"2024-11-12T00:00:00.000","borough":"BRONX","complaints":"759"}
+,{"day":"2024-11-12T00:00:00.000","borough":"BROOKLYN","complaints":"630"}
+,{"day":"2024-11-12T00:00:00.000","borough":"MANHATTAN","complaints":"508"}
+,{"day":"2024-11-12T00:00:00.000","borough":"QUEENS","complaints":"323"}
+,{"day":"2024-11-12T00:00:00.000","borough":"STATEN ISLAND","complaints":"21"}
+,{"day":"2024-11-13T00:00:00.000","borough":"BRONX","complaints":"1048"}
+,{"day":"2024-11-13T00:00:00.000","borough":"BROOKLYN","complaints":"862"}
+,{"day":"2024-11-13T00:00:00.000","borough":"MANHATTAN","complaints":"642"}
+,{"day":"2024-11-13T00:00:00.000","borough":"QUEENS","complaints":"422"}
+,{"day":"2024-11-13T00:00:00.000","borough":"STATEN ISLAND","complaints":"30"}
+,{"day":"2024-11-14T00:00:00.000","borough":"BRONX","complaints":"900"}
+,{"day":"2024-11-14T00:00:00.000","borough":"BROOKLYN","complaints":"660"}
+,{"day":"2024-11-14T00:00:00.000","borough":"MANHATTAN","complaints":"511"}
+,{"day":"2024-11-14T00:00:00.000","borough":"QUEENS","complaints":"363"}
+,{"day":"2024-11-14T00:00:00.000","borough":"STATEN ISLAND","complaints":"23"}
+,{"day":"2024-11-15T00:00:00.000","borough":"BRONX","complaints":"478"}
+,{"day":"2024-11-15T00:00:00.000","borough":"BROOKLYN","complaints":"417"}
+,{"day":"2024-11-15T00:00:00.000","borough":"MANHATTAN","complaints":"364"}
+,{"day":"2024-11-15T00:00:00.000","borough":"QUEENS","complaints":"226"}
+,{"day":"2024-11-15T00:00:00.000","borough":"STATEN ISLAND","complaints":"10"}
+,{"day":"2024-11-16T00:00:00.000","borough":"BRONX","complaints":"359"}
+,{"day":"2024-11-16T00:00:00.000","borough":"BROOKLYN","complaints":"321"}
+,{"day":"2024-11-16T00:00:00.000","borough":"MANHATTAN","complaints":"313"}
+,{"day":"2024-11-16T00:00:00.000","borough":"QUEENS","complaints":"140"}
+,{"day":"2024-11-16T00:00:00.000","borough":"STATEN ISLAND","complaints":"9"}
+,{"day":"2024-11-17T00:00:00.000","borough":"BRONX","complaints":"267"}
+,{"day":"2024-11-17T00:00:00.000","borough":"BROOKLYN","complaints":"254"}
+,{"day":"2024-11-17T00:00:00.000","borough":"MANHATTAN","complaints":"238"}
+,{"day":"2024-11-17T00:00:00.000","borough":"QUEENS","complaints":"104"}
+,{"day":"2024-11-17T00:00:00.000","borough":"STATEN ISLAND","complaints":"6"}
+,{"day":"2024-11-18T00:00:00.000","borough":"BRONX","complaints":"320"}
+,{"day":"2024-11-18T00:00:00.000","borough":"BROOKLYN","complaints":"244"}
+,{"day":"2024-11-18T00:00:00.000","borough":"MANHATTAN","complaints":"261"}
+,{"day":"2024-11-18T00:00:00.000","borough":"QUEENS","complaints":"106"}
+,{"day":"2024-11-18T00:00:00.000","borough":"STATEN ISLAND","complaints":"13"}
+,{"day":"2024-11-19T00:00:00.000","borough":"BRONX","complaints":"363"}
+,{"day":"2024-11-19T00:00:00.000","borough":"BROOKLYN","complaints":"259"}
+,{"day":"2024-11-19T00:00:00.000","borough":"MANHATTAN","complaints":"243"}
+,{"day":"2024-11-19T00:00:00.000","borough":"QUEENS","complaints":"122"}
+,{"day":"2024-11-19T00:00:00.000","borough":"STATEN ISLAND","complaints":"6"}
+,{"day":"2024-11-20T00:00:00.000","borough":"BRONX","complaints":"330"}
+,{"day":"2024-11-20T00:00:00.000","borough":"BROOKLYN","complaints":"268"}
+,{"day":"2024-11-20T00:00:00.000","borough":"MANHATTAN","complaints":"278"}
+,{"day":"2024-11-20T00:00:00.000","borough":"QUEENS","complaints":"124"}
+,{"day":"2024-11-20T00:00:00.000","borough":"STATEN ISLAND","complaints":"9"}
+,{"day":"2024-11-21T00:00:00.000","borough":"BRONX","complaints":"505"}
+,{"day":"2024-11-21T00:00:00.000","borough":"BROOKLYN","complaints":"456"}
+,{"day":"2024-11-21T00:00:00.000","borough":"MANHATTAN","complaints":"376"}
+,{"day":"2024-11-21T00:00:00.000","borough":"QUEENS","complaints":"250"}
+,{"day":"2024-11-21T00:00:00.000","borough":"STATEN ISLAND","complaints":"20"}
+,{"day":"2024-11-22T00:00:00.000","borough":"BRONX","complaints":"776"}
+,{"day":"2024-11-22T00:00:00.000","borough":"BROOKLYN","complaints":"767"}
+,{"day":"2024-11-22T00:00:00.000","borough":"MANHATTAN","complaints":"545"}
+,{"day":"2024-11-22T00:00:00.000","borough":"QUEENS","complaints":"416"}
+,{"day":"2024-11-22T00:00:00.000","borough":"STATEN ISLAND","complaints":"28"}
+,{"day":"2024-11-23T00:00:00.000","borough":"BRONX","complaints":"593"}
+,{"day":"2024-11-23T00:00:00.000","borough":"BROOKLYN","complaints":"494"}
+,{"day":"2024-11-23T00:00:00.000","borough":"MANHATTAN","complaints":"386"}
+,{"day":"2024-11-23T00:00:00.000","borough":"QUEENS","complaints":"257"}
+,{"day":"2024-11-23T00:00:00.000","borough":"STATEN ISLAND","complaints":"7"}
+,{"day":"2024-11-24T00:00:00.000","borough":"BRONX","complaints":"506"}
+,{"day":"2024-11-24T00:00:00.000","borough":"BROOKLYN","complaints":"375"}
+,{"day":"2024-11-24T00:00:00.000","borough":"MANHATTAN","complaints":"328"}
+,{"day":"2024-11-24T00:00:00.000","borough":"QUEENS","complaints":"193"}
+,{"day":"2024-11-24T00:00:00.000","borough":"STATEN ISLAND","complaints":"10"}
+,{"day":"2024-11-25T00:00:00.000","borough":"BRONX","complaints":"492"}
+,{"day":"2024-11-25T00:00:00.000","borough":"BROOKLYN","complaints":"455"}
+,{"day":"2024-11-25T00:00:00.000","borough":"MANHATTAN","complaints":"326"}
+,{"day":"2024-11-25T00:00:00.000","borough":"QUEENS","complaints":"216"}
+,{"day":"2024-11-25T00:00:00.000","borough":"STATEN ISLAND","complaints":"11"}
+,{"day":"2024-11-26T00:00:00.000","borough":"BRONX","complaints":"396"}
+,{"day":"2024-11-26T00:00:00.000","borough":"BROOKLYN","complaints":"273"}
+,{"day":"2024-11-26T00:00:00.000","borough":"MANHATTAN","complaints":"226"}
+,{"day":"2024-11-26T00:00:00.000","borough":"QUEENS","complaints":"126"}
+,{"day":"2024-11-26T00:00:00.000","borough":"STATEN ISLAND","complaints":"7"}
+,{"day":"2024-11-27T00:00:00.000","borough":"BRONX","complaints":"599"}
+,{"day":"2024-11-27T00:00:00.000","borough":"BROOKLYN","complaints":"287"}
+,{"day":"2024-11-27T00:00:00.000","borough":"MANHATTAN","complaints":"262"}
+,{"day":"2024-11-27T00:00:00.000","borough":"QUEENS","complaints":"168"}
+,{"day":"2024-11-27T00:00:00.000","borough":"STATEN ISLAND","complaints":"13"}
+,{"day":"2024-11-28T00:00:00.000","borough":"BRONX","complaints":"381"}
+,{"day":"2024-11-28T00:00:00.000","borough":"BROOKLYN","complaints":"264"}
+,{"day":"2024-11-28T00:00:00.000","borough":"MANHATTAN","complaints":"186"}
+,{"day":"2024-11-28T00:00:00.000","borough":"QUEENS","complaints":"161"}
+,{"day":"2024-11-28T00:00:00.000","borough":"STATEN ISLAND","complaints":"10"}
+,{"day":"2024-11-29T00:00:00.000","borough":"BRONX","complaints":"600"}
+,{"day":"2024-11-29T00:00:00.000","borough":"BROOKLYN","complaints":"480"}
+,{"day":"2024-11-29T00:00:00.000","borough":"MANHATTAN","complaints":"311"}
+,{"day":"2024-11-29T00:00:00.000","borough":"QUEENS","complaints":"230"}
+,{"day":"2024-11-29T00:00:00.000","borough":"STATEN ISLAND","complaints":"7"}
+,{"day":"2024-11-30T00:00:00.000","borough":"BRONX","complaints":"923"}
+,{"day":"2024-11-30T00:00:00.000","borough":"BROOKLYN","complaints":"629"}
+,{"day":"2024-11-30T00:00:00.000","borough":"MANHATTAN","complaints":"499"}
+,{"day":"2024-11-30T00:00:00.000","borough":"QUEENS","complaints":"402"}
+,{"day":"2024-11-30T00:00:00.000","borough":"STATEN ISLAND","complaints":"17"}
+,{"day":"2024-12-01T00:00:00.000","borough":"BRONX","complaints":"1072"}
+,{"day":"2024-12-01T00:00:00.000","borough":"BROOKLYN","complaints":"712"}
+,{"day":"2024-12-01T00:00:00.000","borough":"MANHATTAN","complaints":"712"}
+,{"day":"2024-12-01T00:00:00.000","borough":"QUEENS","complaints":"420"}
+,{"day":"2024-12-01T00:00:00.000","borough":"STATEN ISLAND","complaints":"20"}
+,{"day":"2024-12-02T00:00:00.000","borough":"BRONX","complaints":"1125"}
+,{"day":"2024-12-02T00:00:00.000","borough":"BROOKLYN","complaints":"767"}
+,{"day":"2024-12-02T00:00:00.000","borough":"MANHATTAN","complaints":"690"}
+,{"day":"2024-12-02T00:00:00.000","borough":"QUEENS","complaints":"441"}
+,{"day":"2024-12-02T00:00:00.000","borough":"STATEN ISLAND","complaints":"43"}
+,{"day":"2024-12-03T00:00:00.000","borough":"BRONX","complaints":"957"}
+,{"day":"2024-12-03T00:00:00.000","borough":"BROOKLYN","complaints":"696"}
+,{"day":"2024-12-03T00:00:00.000","borough":"MANHATTAN","complaints":"634"}
+,{"day":"2024-12-03T00:00:00.000","borough":"QUEENS","complaints":"359"}
+,{"day":"2024-12-03T00:00:00.000","borough":"STATEN ISLAND","complaints":"22"}
+,{"day":"2024-12-04T00:00:00.000","borough":"BRONX","complaints":"1018"}
+,{"day":"2024-12-04T00:00:00.000","borough":"BROOKLYN","complaints":"620"}
+,{"day":"2024-12-04T00:00:00.000","borough":"MANHATTAN","complaints":"634"}
+,{"day":"2024-12-04T00:00:00.000","borough":"QUEENS","complaints":"383"}
+,{"day":"2024-12-04T00:00:00.000","borough":"STATEN ISLAND","complaints":"40"}
+,{"day":"2024-12-05T00:00:00.000","borough":"BRONX","complaints":"963"}
+,{"day":"2024-12-05T00:00:00.000","borough":"BROOKLYN","complaints":"712"}
+,{"day":"2024-12-05T00:00:00.000","borough":"MANHATTAN","complaints":"545"}
+,{"day":"2024-12-05T00:00:00.000","borough":"QUEENS","complaints":"415"}
+,{"day":"2024-12-05T00:00:00.000","borough":"STATEN ISLAND","complaints":"36"}
+,{"day":"2024-12-06T00:00:00.000","borough":"BRONX","complaints":"986"}
+,{"day":"2024-12-06T00:00:00.000","borough":"BROOKLYN","complaints":"754"}
+,{"day":"2024-12-06T00:00:00.000","borough":"MANHATTAN","complaints":"638"}
+,{"day":"2024-12-06T00:00:00.000","borough":"QUEENS","complaints":"399"}
+,{"day":"2024-12-06T00:00:00.000","borough":"STATEN ISLAND","complaints":"43"}
+,{"day":"2024-12-07T00:00:00.000","borough":"BRONX","complaints":"696"}
+,{"day":"2024-12-07T00:00:00.000","borough":"BROOKLYN","complaints":"469"}
+,{"day":"2024-12-07T00:00:00.000","borough":"MANHATTAN","complaints":"463"}
+,{"day":"2024-12-07T00:00:00.000","borough":"QUEENS","complaints":"269"}
+,{"day":"2024-12-07T00:00:00.000","borough":"STATEN ISLAND","complaints":"31"}
+,{"day":"2024-12-08T00:00:00.000","borough":"BRONX","complaints":"454"}
+,{"day":"2024-12-08T00:00:00.000","borough":"BROOKLYN","complaints":"326"}
+,{"day":"2024-12-08T00:00:00.000","borough":"MANHATTAN","complaints":"342"}
+,{"day":"2024-12-08T00:00:00.000","borough":"QUEENS","complaints":"173"}
+,{"day":"2024-12-08T00:00:00.000","borough":"STATEN ISLAND","complaints":"15"}
+,{"day":"2024-12-09T00:00:00.000","borough":"BRONX","complaints":"434"}
+,{"day":"2024-12-09T00:00:00.000","borough":"BROOKLYN","complaints":"335"}
+,{"day":"2024-12-09T00:00:00.000","borough":"MANHATTAN","complaints":"320"}
+,{"day":"2024-12-09T00:00:00.000","borough":"QUEENS","complaints":"199"}
+,{"day":"2024-12-09T00:00:00.000","borough":"STATEN ISLAND","complaints":"15"}
+,{"day":"2024-12-10T00:00:00.000","borough":"BRONX","complaints":"432"}
+,{"day":"2024-12-10T00:00:00.000","borough":"BROOKLYN","complaints":"317"}
+,{"day":"2024-12-10T00:00:00.000","borough":"MANHATTAN","complaints":"361"}
+,{"day":"2024-12-10T00:00:00.000","borough":"QUEENS","complaints":"162"}
+,{"day":"2024-12-10T00:00:00.000","borough":"STATEN ISLAND","complaints":"17"}
+,{"day":"2024-12-11T00:00:00.000","borough":"BRONX","complaints":"342"}
+,{"day":"2024-12-11T00:00:00.000","borough":"BROOKLYN","complaints":"294"}
+,{"day":"2024-12-11T00:00:00.000","borough":"MANHATTAN","complaints":"239"}
+,{"day":"2024-12-11T00:00:00.000","borough":"QUEENS","complaints":"152"}
+,{"day":"2024-12-11T00:00:00.000","borough":"STATEN ISLAND","complaints":"12"}
+,{"day":"2024-12-12T00:00:00.000","borough":"BRONX","complaints":"737"}
+,{"day":"2024-12-12T00:00:00.000","borough":"BROOKLYN","complaints":"520"}
+,{"day":"2024-12-12T00:00:00.000","borough":"MANHATTAN","complaints":"400"}
+,{"day":"2024-12-12T00:00:00.000","borough":"QUEENS","complaints":"331"}
+,{"day":"2024-12-12T00:00:00.000","borough":"STATEN ISLAND","complaints":"20"}
+,{"day":"2024-12-13T00:00:00.000","borough":"BRONX","complaints":"922"}
+,{"day":"2024-12-13T00:00:00.000","borough":"BROOKLYN","complaints":"702"}
+,{"day":"2024-12-13T00:00:00.000","borough":"MANHATTAN","complaints":"566"}
+,{"day":"2024-12-13T00:00:00.000","borough":"QUEENS","complaints":"391"}
+,{"day":"2024-12-13T00:00:00.000","borough":"STATEN ISLAND","complaints":"34"}
+,{"day":"2024-12-14T00:00:00.000","borough":"BRONX","complaints":"885"}
+,{"day":"2024-12-14T00:00:00.000","borough":"BROOKLYN","complaints":"654"}
+,{"day":"2024-12-14T00:00:00.000","borough":"MANHATTAN","complaints":"627"}
+,{"day":"2024-12-14T00:00:00.000","borough":"QUEENS","complaints":"305"}
+,{"day":"2024-12-14T00:00:00.000","borough":"STATEN ISLAND","complaints":"30"}
+,{"day":"2024-12-15T00:00:00.000","borough":"BRONX","complaints":"784"}
+,{"day":"2024-12-15T00:00:00.000","borough":"BROOKLYN","complaints":"502"}
+,{"day":"2024-12-15T00:00:00.000","borough":"MANHATTAN","complaints":"468"}
+,{"day":"2024-12-15T00:00:00.000","borough":"QUEENS","complaints":"238"}
+,{"day":"2024-12-15T00:00:00.000","borough":"STATEN ISLAND","complaints":"24"}
+,{"day":"2024-12-16T00:00:00.000","borough":"BRONX","complaints":"490"}
+,{"day":"2024-12-16T00:00:00.000","borough":"BROOKLYN","complaints":"350"}
+,{"day":"2024-12-16T00:00:00.000","borough":"MANHATTAN","complaints":"362"}
+,{"day":"2024-12-16T00:00:00.000","borough":"QUEENS","complaints":"186"}
+,{"day":"2024-12-16T00:00:00.000","borough":"STATEN ISLAND","complaints":"20"}
+,{"day":"2024-12-17T00:00:00.000","borough":"BRONX","complaints":"320"}
+,{"day":"2024-12-17T00:00:00.000","borough":"BROOKLYN","complaints":"228"}
+,{"day":"2024-12-17T00:00:00.000","borough":"MANHATTAN","complaints":"200"}
+,{"day":"2024-12-17T00:00:00.000","borough":"QUEENS","complaints":"144"}
+,{"day":"2024-12-17T00:00:00.000","borough":"STATEN ISLAND","complaints":"6"}
+,{"day":"2024-12-18T00:00:00.000","borough":"BRONX","complaints":"393"}
+,{"day":"2024-12-18T00:00:00.000","borough":"BROOKLYN","complaints":"219"}
+,{"day":"2024-12-18T00:00:00.000","borough":"MANHATTAN","complaints":"210"}
+,{"day":"2024-12-18T00:00:00.000","borough":"QUEENS","complaints":"148"}
+,{"day":"2024-12-18T00:00:00.000","borough":"STATEN ISLAND","complaints":"9"}
+,{"day":"2024-12-19T00:00:00.000","borough":"BRONX","complaints":"496"}
+,{"day":"2024-12-19T00:00:00.000","borough":"BROOKLYN","complaints":"443"}
+,{"day":"2024-12-19T00:00:00.000","borough":"MANHATTAN","complaints":"300"}
+,{"day":"2024-12-19T00:00:00.000","borough":"QUEENS","complaints":"167"}
+,{"day":"2024-12-19T00:00:00.000","borough":"STATEN ISLAND","complaints":"12"}
+,{"day":"2024-12-20T00:00:00.000","borough":"BRONX","complaints":"640"}
+,{"day":"2024-12-20T00:00:00.000","borough":"BROOKLYN","complaints":"428"}
+,{"day":"2024-12-20T00:00:00.000","borough":"MANHATTAN","complaints":"344"}
+,{"day":"2024-12-20T00:00:00.000","borough":"QUEENS","complaints":"259"}
+,{"day":"2024-12-20T00:00:00.000","borough":"STATEN ISLAND","complaints":"8"}
+,{"day":"2024-12-21T00:00:00.000","borough":"BRONX","complaints":"877"}
+,{"day":"2024-12-21T00:00:00.000","borough":"BROOKLYN","complaints":"563"}
+,{"day":"2024-12-21T00:00:00.000","borough":"MANHATTAN","complaints":"538"}
+,{"day":"2024-12-21T00:00:00.000","borough":"QUEENS","complaints":"302"}
+,{"day":"2024-12-21T00:00:00.000","borough":"STATEN ISLAND","complaints":"19"}
+,{"day":"2024-12-22T00:00:00.000","borough":"BRONX","complaints":"1795"}
+,{"day":"2024-12-22T00:00:00.000","borough":"BROOKLYN","complaints":"1249"}
+,{"day":"2024-12-22T00:00:00.000","borough":"MANHATTAN","complaints":"1083"}
+,{"day":"2024-12-22T00:00:00.000","borough":"QUEENS","complaints":"644"}
+,{"day":"2024-12-22T00:00:00.000","borough":"STATEN ISLAND","complaints":"40"}
+,{"day":"2024-12-23T00:00:00.000","borough":"BRONX","complaints":"1953"}
+,{"day":"2024-12-23T00:00:00.000","borough":"BROOKLYN","complaints":"1499"}
+,{"day":"2024-12-23T00:00:00.000","borough":"MANHATTAN","complaints":"1090"}
+,{"day":"2024-12-23T00:00:00.000","borough":"QUEENS","complaints":"688"}
+,{"day":"2024-12-23T00:00:00.000","borough":"STATEN ISLAND","complaints":"83"}
+,{"day":"2024-12-24T00:00:00.000","borough":"BRONX","complaints":"996"}
+,{"day":"2024-12-24T00:00:00.000","borough":"BROOKLYN","complaints":"575"}
+,{"day":"2024-12-24T00:00:00.000","borough":"MANHATTAN","complaints":"480"}
+,{"day":"2024-12-24T00:00:00.000","borough":"QUEENS","complaints":"318"}
+,{"day":"2024-12-24T00:00:00.000","borough":"STATEN ISLAND","complaints":"26"}
+,{"day":"2024-12-25T00:00:00.000","borough":"BRONX","complaints":"613"}
+,{"day":"2024-12-25T00:00:00.000","borough":"BROOKLYN","complaints":"323"}
+,{"day":"2024-12-25T00:00:00.000","borough":"MANHATTAN","complaints":"358"}
+,{"day":"2024-12-25T00:00:00.000","borough":"QUEENS","complaints":"170"}
+,{"day":"2024-12-25T00:00:00.000","borough":"STATEN ISLAND","complaints":"14"}
+,{"day":"2024-12-26T00:00:00.000","borough":"BRONX","complaints":"824"}
+,{"day":"2024-12-26T00:00:00.000","borough":"BROOKLYN","complaints":"421"}
+,{"day":"2024-12-26T00:00:00.000","borough":"MANHATTAN","complaints":"497"}
+,{"day":"2024-12-26T00:00:00.000","borough":"QUEENS","complaints":"240"}
+,{"day":"2024-12-26T00:00:00.000","borough":"STATEN ISLAND","complaints":"41"}
+,{"day":"2024-12-27T00:00:00.000","borough":"BRONX","complaints":"738"}
+,{"day":"2024-12-27T00:00:00.000","borough":"BROOKLYN","complaints":"373"}
+,{"day":"2024-12-27T00:00:00.000","borough":"MANHATTAN","complaints":"390"}
+,{"day":"2024-12-27T00:00:00.000","borough":"QUEENS","complaints":"218"}
+,{"day":"2024-12-27T00:00:00.000","borough":"STATEN ISLAND","complaints":"17"}
+,{"day":"2024-12-28T00:00:00.000","borough":"BRONX","complaints":"543"}
+,{"day":"2024-12-28T00:00:00.000","borough":"BROOKLYN","complaints":"250"}
+,{"day":"2024-12-28T00:00:00.000","borough":"MANHATTAN","complaints":"200"}
+,{"day":"2024-12-28T00:00:00.000","borough":"QUEENS","complaints":"130"}
+,{"day":"2024-12-28T00:00:00.000","borough":"STATEN ISLAND","complaints":"4"}
+,{"day":"2024-12-29T00:00:00.000","borough":"BRONX","complaints":"285"}
+,{"day":"2024-12-29T00:00:00.000","borough":"BROOKLYN","complaints":"138"}
+,{"day":"2024-12-29T00:00:00.000","borough":"MANHATTAN","complaints":"152"}
+,{"day":"2024-12-29T00:00:00.000","borough":"QUEENS","complaints":"113"}
+,{"day":"2024-12-29T00:00:00.000","borough":"STATEN ISLAND","complaints":"7"}
+,{"day":"2024-12-30T00:00:00.000","borough":"BRONX","complaints":"353"}
+,{"day":"2024-12-30T00:00:00.000","borough":"BROOKLYN","complaints":"221"}
+,{"day":"2024-12-30T00:00:00.000","borough":"MANHATTAN","complaints":"246"}
+,{"day":"2024-12-30T00:00:00.000","borough":"QUEENS","complaints":"137"}
+,{"day":"2024-12-30T00:00:00.000","borough":"STATEN ISLAND","complaints":"9"}
+,{"day":"2024-12-31T00:00:00.000","borough":"BRONX","complaints":"340"}
+,{"day":"2024-12-31T00:00:00.000","borough":"BROOKLYN","complaints":"183"}
+,{"day":"2024-12-31T00:00:00.000","borough":"MANHATTAN","complaints":"200"}
+,{"day":"2024-12-31T00:00:00.000","borough":"QUEENS","complaints":"95"}
+,{"day":"2024-12-31T00:00:00.000","borough":"STATEN ISLAND","complaints":"10"}
+,{"day":"2025-01-01T00:00:00.000","borough":"BRONX","complaints":"387"}
+,{"day":"2025-01-01T00:00:00.000","borough":"BROOKLYN","complaints":"210"}
+,{"day":"2025-01-01T00:00:00.000","borough":"MANHATTAN","complaints":"222"}
+,{"day":"2025-01-01T00:00:00.000","borough":"QUEENS","complaints":"125"}
+,{"day":"2025-01-01T00:00:00.000","borough":"STATEN ISLAND","complaints":"7"}
+,{"day":"2025-01-02T00:00:00.000","borough":"BRONX","complaints":"633"}
+,{"day":"2025-01-02T00:00:00.000","borough":"BROOKLYN","complaints":"454"}
+,{"day":"2025-01-02T00:00:00.000","borough":"MANHATTAN","complaints":"365"}
+,{"day":"2025-01-02T00:00:00.000","borough":"QUEENS","complaints":"240"}
+,{"day":"2025-01-02T00:00:00.000","borough":"STATEN ISLAND","complaints":"12"}
+,{"day":"2025-01-03T00:00:00.000","borough":"BRONX","complaints":"605"}
+,{"day":"2025-01-03T00:00:00.000","borough":"BROOKLYN","complaints":"445"}
+,{"day":"2025-01-03T00:00:00.000","borough":"MANHATTAN","complaints":"342"}
+,{"day":"2025-01-03T00:00:00.000","borough":"QUEENS","complaints":"237"}
+,{"day":"2025-01-03T00:00:00.000","borough":"STATEN ISLAND","complaints":"9"}
+,{"day":"2025-01-04T00:00:00.000","borough":"BRONX","complaints":"853"}
+,{"day":"2025-01-04T00:00:00.000","borough":"BROOKLYN","complaints":"641"}
+,{"day":"2025-01-04T00:00:00.000","borough":"MANHATTAN","complaints":"448"}
+,{"day":"2025-01-04T00:00:00.000","borough":"QUEENS","complaints":"379"}
+,{"day":"2025-01-04T00:00:00.000","borough":"STATEN ISLAND","complaints":"18"}
+,{"day":"2025-01-05T00:00:00.000","borough":"BRONX","complaints":"888"}
+,{"day":"2025-01-05T00:00:00.000","borough":"BROOKLYN","complaints":"501"}
+,{"day":"2025-01-05T00:00:00.000","borough":"MANHATTAN","complaints":"484"}
+,{"day":"2025-01-05T00:00:00.000","borough":"QUEENS","complaints":"313"}
+,{"day":"2025-01-05T00:00:00.000","borough":"STATEN ISLAND","complaints":"19"}
+,{"day":"2025-01-06T00:00:00.000","borough":"BRONX","complaints":"919"}
+,{"day":"2025-01-06T00:00:00.000","borough":"BROOKLYN","complaints":"644"}
+,{"day":"2025-01-06T00:00:00.000","borough":"MANHATTAN","complaints":"581"}
+,{"day":"2025-01-06T00:00:00.000","borough":"QUEENS","complaints":"321"}
+,{"day":"2025-01-06T00:00:00.000","borough":"STATEN ISLAND","complaints":"33"}
+,{"day":"2025-01-07T00:00:00.000","borough":"BRONX","complaints":"1437"}
+,{"day":"2025-01-07T00:00:00.000","borough":"BROOKLYN","complaints":"935"}
+,{"day":"2025-01-07T00:00:00.000","borough":"MANHATTAN","complaints":"811"}
+,{"day":"2025-01-07T00:00:00.000","borough":"QUEENS","complaints":"446"}
+,{"day":"2025-01-07T00:00:00.000","borough":"STATEN ISLAND","complaints":"30"}
+,{"day":"2025-01-08T00:00:00.000","borough":"BRONX","complaints":"1420"}
+,{"day":"2025-01-08T00:00:00.000","borough":"BROOKLYN","complaints":"1019"}
+,{"day":"2025-01-08T00:00:00.000","borough":"MANHATTAN","complaints":"880"}
+,{"day":"2025-01-08T00:00:00.000","borough":"QUEENS","complaints":"491"}
+,{"day":"2025-01-08T00:00:00.000","borough":"STATEN ISLAND","complaints":"35"}
+,{"day":"2025-01-09T00:00:00.000","borough":"BRONX","complaints":"1286"}
+,{"day":"2025-01-09T00:00:00.000","borough":"BROOKLYN","complaints":"994"}
+,{"day":"2025-01-09T00:00:00.000","borough":"MANHATTAN","complaints":"766"}
+,{"day":"2025-01-09T00:00:00.000","borough":"QUEENS","complaints":"516"}
+,{"day":"2025-01-09T00:00:00.000","borough":"STATEN ISLAND","complaints":"37"}
+,{"day":"2025-01-10T00:00:00.000","borough":"BRONX","complaints":"849"}
+,{"day":"2025-01-10T00:00:00.000","borough":"BROOKLYN","complaints":"544"}
+,{"day":"2025-01-10T00:00:00.000","borough":"MANHATTAN","complaints":"470"}
+,{"day":"2025-01-10T00:00:00.000","borough":"QUEENS","complaints":"219"}
+,{"day":"2025-01-10T00:00:00.000","borough":"STATEN ISLAND","complaints":"12"}
+,{"day":"2025-01-11T00:00:00.000","borough":"BRONX","complaints":"573"}
+,{"day":"2025-01-11T00:00:00.000","borough":"BROOKLYN","complaints":"327"}
+,{"day":"2025-01-11T00:00:00.000","borough":"MANHATTAN","complaints":"358"}
+,{"day":"2025-01-11T00:00:00.000","borough":"QUEENS","complaints":"167"}
+,{"day":"2025-01-11T00:00:00.000","borough":"STATEN ISLAND","complaints":"15"}
+,{"day":"2025-01-12T00:00:00.000","borough":"BRONX","complaints":"540"}
+,{"day":"2025-01-12T00:00:00.000","borough":"BROOKLYN","complaints":"312"}
+,{"day":"2025-01-12T00:00:00.000","borough":"MANHATTAN","complaints":"323"}
+,{"day":"2025-01-12T00:00:00.000","borough":"QUEENS","complaints":"165"}
+,{"day":"2025-01-12T00:00:00.000","borough":"STATEN ISLAND","complaints":"6"}
+,{"day":"2025-01-13T00:00:00.000","borough":"BRONX","complaints":"544"}
+,{"day":"2025-01-13T00:00:00.000","borough":"BROOKLYN","complaints":"355"}
+,{"day":"2025-01-13T00:00:00.000","borough":"MANHATTAN","complaints":"380"}
+,{"day":"2025-01-13T00:00:00.000","borough":"QUEENS","complaints":"195"}
+,{"day":"2025-01-13T00:00:00.000","borough":"STATEN ISLAND","complaints":"20"}
+,{"day":"2025-01-14T00:00:00.000","borough":"BRONX","complaints":"769"}
+,{"day":"2025-01-14T00:00:00.000","borough":"BROOKLYN","complaints":"456"}
+,{"day":"2025-01-14T00:00:00.000","borough":"MANHATTAN","complaints":"413"}
+,{"day":"2025-01-14T00:00:00.000","borough":"QUEENS","complaints":"263"}
+,{"day":"2025-01-14T00:00:00.000","borough":"STATEN ISLAND","complaints":"15"}
+,{"day":"2025-01-15T00:00:00.000","borough":"BRONX","complaints":"890"}
+,{"day":"2025-01-15T00:00:00.000","borough":"BROOKLYN","complaints":"550"}
+,{"day":"2025-01-15T00:00:00.000","borough":"MANHATTAN","complaints":"457"}
+,{"day":"2025-01-15T00:00:00.000","borough":"QUEENS","complaints":"309"}
+,{"day":"2025-01-15T00:00:00.000","borough":"STATEN ISLAND","complaints":"22"}
+,{"day":"2025-01-16T00:00:00.000","borough":"BRONX","complaints":"790"}
+,{"day":"2025-01-16T00:00:00.000","borough":"BROOKLYN","complaints":"490"}
+,{"day":"2025-01-16T00:00:00.000","borough":"MANHATTAN","complaints":"467"}
+,{"day":"2025-01-16T00:00:00.000","borough":"QUEENS","complaints":"298"}
+,{"day":"2025-01-16T00:00:00.000","borough":"STATEN ISLAND","complaints":"25"}
+,{"day":"2025-01-17T00:00:00.000","borough":"BRONX","complaints":"536"}
+,{"day":"2025-01-17T00:00:00.000","borough":"BROOKLYN","complaints":"390"}
+,{"day":"2025-01-17T00:00:00.000","borough":"MANHATTAN","complaints":"410"}
+,{"day":"2025-01-17T00:00:00.000","borough":"QUEENS","complaints":"233"}
+,{"day":"2025-01-17T00:00:00.000","borough":"STATEN ISLAND","complaints":"10"}
+,{"day":"2025-01-18T00:00:00.000","borough":"BRONX","complaints":"542"}
+,{"day":"2025-01-18T00:00:00.000","borough":"BROOKLYN","complaints":"276"}
+,{"day":"2025-01-18T00:00:00.000","borough":"MANHATTAN","complaints":"319"}
+,{"day":"2025-01-18T00:00:00.000","borough":"QUEENS","complaints":"158"}
+,{"day":"2025-01-18T00:00:00.000","borough":"STATEN ISLAND","complaints":"10"}
+,{"day":"2025-01-19T00:00:00.000","borough":"BRONX","complaints":"663"}
+,{"day":"2025-01-19T00:00:00.000","borough":"BROOKLYN","complaints":"353"}
+,{"day":"2025-01-19T00:00:00.000","borough":"MANHATTAN","complaints":"315"}
+,{"day":"2025-01-19T00:00:00.000","borough":"QUEENS","complaints":"181"}
+,{"day":"2025-01-19T00:00:00.000","borough":"STATEN ISLAND","complaints":"14"}
+,{"day":"2025-01-20T00:00:00.000","borough":"BRONX","complaints":"1072"}
+,{"day":"2025-01-20T00:00:00.000","borough":"BROOKLYN","complaints":"622"}
+,{"day":"2025-01-20T00:00:00.000","borough":"MANHATTAN","complaints":"737"}
+,{"day":"2025-01-20T00:00:00.000","borough":"QUEENS","complaints":"321"}
+,{"day":"2025-01-20T00:00:00.000","borough":"STATEN ISLAND","complaints":"23"}
+,{"day":"2025-01-21T00:00:00.000","borough":"BRONX","complaints":"1782"}
+,{"day":"2025-01-21T00:00:00.000","borough":"BROOKLYN","complaints":"1258"}
+,{"day":"2025-01-21T00:00:00.000","borough":"MANHATTAN","complaints":"1111"}
+,{"day":"2025-01-21T00:00:00.000","borough":"QUEENS","complaints":"604"}
+,{"day":"2025-01-21T00:00:00.000","borough":"STATEN ISLAND","complaints":"55"}
+,{"day":"2025-01-22T00:00:00.000","borough":"BRONX","complaints":"1826"}
+,{"day":"2025-01-22T00:00:00.000","borough":"BROOKLYN","complaints":"1279"}
+,{"day":"2025-01-22T00:00:00.000","borough":"MANHATTAN","complaints":"1196"}
+,{"day":"2025-01-22T00:00:00.000","borough":"QUEENS","complaints":"565"}
+,{"day":"2025-01-22T00:00:00.000","borough":"STATEN ISLAND","complaints":"39"}
+,{"day":"2025-01-23T00:00:00.000","borough":"BRONX","complaints":"1189"}
+,{"day":"2025-01-23T00:00:00.000","borough":"BROOKLYN","complaints":"819"}
+,{"day":"2025-01-23T00:00:00.000","borough":"MANHATTAN","complaints":"796"}
+,{"day":"2025-01-23T00:00:00.000","borough":"QUEENS","complaints":"399"}
+,{"day":"2025-01-23T00:00:00.000","borough":"STATEN ISLAND","complaints":"34"}
+,{"day":"2025-01-24T00:00:00.000","borough":"BRONX","complaints":"738"}
+,{"day":"2025-01-24T00:00:00.000","borough":"BROOKLYN","complaints":"566"}
+,{"day":"2025-01-24T00:00:00.000","borough":"MANHATTAN","complaints":"516"}
+,{"day":"2025-01-24T00:00:00.000","borough":"QUEENS","complaints":"303"}
+,{"day":"2025-01-24T00:00:00.000","borough":"STATEN ISLAND","complaints":"21"}
+,{"day":"2025-01-25T00:00:00.000","borough":"BRONX","complaints":"705"}
+,{"day":"2025-01-25T00:00:00.000","borough":"BROOKLYN","complaints":"508"}
+,{"day":"2025-01-25T00:00:00.000","borough":"MANHATTAN","complaints":"544"}
+,{"day":"2025-01-25T00:00:00.000","borough":"QUEENS","complaints":"278"}
+,{"day":"2025-01-25T00:00:00.000","borough":"STATEN ISLAND","complaints":"23"}
+,{"day":"2025-01-26T00:00:00.000","borough":"BRONX","complaints":"553"}
+,{"day":"2025-01-26T00:00:00.000","borough":"BROOKLYN","complaints":"318"}
+,{"day":"2025-01-26T00:00:00.000","borough":"MANHATTAN","complaints":"295"}
+,{"day":"2025-01-26T00:00:00.000","borough":"QUEENS","complaints":"198"}
+,{"day":"2025-01-26T00:00:00.000","borough":"STATEN ISLAND","complaints":"6"}
+,{"day":"2025-01-27T00:00:00.000","borough":"BRONX","complaints":"521"}
+,{"day":"2025-01-27T00:00:00.000","borough":"BROOKLYN","complaints":"374"}
+,{"day":"2025-01-27T00:00:00.000","borough":"MANHATTAN","complaints":"352"}
+,{"day":"2025-01-27T00:00:00.000","borough":"QUEENS","complaints":"218"}
+,{"day":"2025-01-27T00:00:00.000","borough":"STATEN ISLAND","complaints":"19"}
+,{"day":"2025-01-28T00:00:00.000","borough":"BRONX","complaints":"492"}
+,{"day":"2025-01-28T00:00:00.000","borough":"BROOKLYN","complaints":"290"}
+,{"day":"2025-01-28T00:00:00.000","borough":"MANHATTAN","complaints":"327"}
+,{"day":"2025-01-28T00:00:00.000","borough":"QUEENS","complaints":"239"}
+,{"day":"2025-01-28T00:00:00.000","borough":"STATEN ISLAND","complaints":"27"}
+,{"day":"2025-01-29T00:00:00.000","borough":"BRONX","complaints":"465"}
+,{"day":"2025-01-29T00:00:00.000","borough":"BROOKLYN","complaints":"283"}
+,{"day":"2025-01-29T00:00:00.000","borough":"MANHATTAN","complaints":"253"}
+,{"day":"2025-01-29T00:00:00.000","borough":"QUEENS","complaints":"181"}
+,{"day":"2025-01-29T00:00:00.000","borough":"STATEN ISLAND","complaints":"6"}
+,{"day":"2025-01-30T00:00:00.000","borough":"BRONX","complaints":"530"}
+,{"day":"2025-01-30T00:00:00.000","borough":"BROOKLYN","complaints":"337"}
+,{"day":"2025-01-30T00:00:00.000","borough":"MANHATTAN","complaints":"336"}
+,{"day":"2025-01-30T00:00:00.000","borough":"QUEENS","complaints":"219"}
+,{"day":"2025-01-30T00:00:00.000","borough":"STATEN ISLAND","complaints":"17"}
+,{"day":"2025-01-31T00:00:00.000","borough":"BRONX","complaints":"344"}
+,{"day":"2025-01-31T00:00:00.000","borough":"BROOKLYN","complaints":"244"}
+,{"day":"2025-01-31T00:00:00.000","borough":"MANHATTAN","complaints":"264"}
+,{"day":"2025-01-31T00:00:00.000","borough":"QUEENS","complaints":"146"}
+,{"day":"2025-01-31T00:00:00.000","borough":"STATEN ISLAND","complaints":"10"}
+,{"day":"2025-02-01T00:00:00.000","borough":"BRONX","complaints":"539"}
+,{"day":"2025-02-01T00:00:00.000","borough":"BROOKLYN","complaints":"281"}
+,{"day":"2025-02-01T00:00:00.000","borough":"MANHATTAN","complaints":"337"}
+,{"day":"2025-02-01T00:00:00.000","borough":"QUEENS","complaints":"176"}
+,{"day":"2025-02-01T00:00:00.000","borough":"STATEN ISLAND","complaints":"14"}
+,{"day":"2025-02-02T00:00:00.000","borough":"BRONX","complaints":"761"}
+,{"day":"2025-02-02T00:00:00.000","borough":"BROOKLYN","complaints":"496"}
+,{"day":"2025-02-02T00:00:00.000","borough":"MANHATTAN","complaints":"500"}
+,{"day":"2025-02-02T00:00:00.000","borough":"QUEENS","complaints":"266"}
+,{"day":"2025-02-02T00:00:00.000","borough":"STATEN ISLAND","complaints":"21"}
+,{"day":"2025-02-03T00:00:00.000","borough":"BRONX","complaints":"513"}
+,{"day":"2025-02-03T00:00:00.000","borough":"BROOKLYN","complaints":"300"}
+,{"day":"2025-02-03T00:00:00.000","borough":"MANHATTAN","complaints":"340"}
+,{"day":"2025-02-03T00:00:00.000","borough":"QUEENS","complaints":"150"}
+,{"day":"2025-02-03T00:00:00.000","borough":"STATEN ISLAND","complaints":"25"}
+,{"day":"2025-02-04T00:00:00.000","borough":"BRONX","complaints":"492"}
+,{"day":"2025-02-04T00:00:00.000","borough":"BROOKLYN","complaints":"342"}
+,{"day":"2025-02-04T00:00:00.000","borough":"MANHATTAN","complaints":"318"}
+,{"day":"2025-02-04T00:00:00.000","borough":"QUEENS","complaints":"180"}
+,{"day":"2025-02-04T00:00:00.000","borough":"STATEN ISLAND","complaints":"12"}
+,{"day":"2025-02-05T00:00:00.000","borough":"BRONX","complaints":"616"}
+,{"day":"2025-02-05T00:00:00.000","borough":"BROOKLYN","complaints":"390"}
+,{"day":"2025-02-05T00:00:00.000","borough":"MANHATTAN","complaints":"424"}
+,{"day":"2025-02-05T00:00:00.000","borough":"QUEENS","complaints":"195"}
+,{"day":"2025-02-05T00:00:00.000","borough":"STATEN ISLAND","complaints":"19"}
+,{"day":"2025-02-06T00:00:00.000","borough":"BRONX","complaints":"573"}
+,{"day":"2025-02-06T00:00:00.000","borough":"BROOKLYN","complaints":"346"}
+,{"day":"2025-02-06T00:00:00.000","borough":"MANHATTAN","complaints":"374"}
+,{"day":"2025-02-06T00:00:00.000","borough":"QUEENS","complaints":"214"}
+,{"day":"2025-02-06T00:00:00.000","borough":"STATEN ISLAND","complaints":"17"}
+,{"day":"2025-02-07T00:00:00.000","borough":"BRONX","complaints":"418"}
+,{"day":"2025-02-07T00:00:00.000","borough":"BROOKLYN","complaints":"278"}
+,{"day":"2025-02-07T00:00:00.000","borough":"MANHATTAN","complaints":"287"}
+,{"day":"2025-02-07T00:00:00.000","borough":"QUEENS","complaints":"131"}
+,{"day":"2025-02-07T00:00:00.000","borough":"STATEN ISLAND","complaints":"17"}
+,{"day":"2025-02-08T00:00:00.000","borough":"BRONX","complaints":"579"}
+,{"day":"2025-02-08T00:00:00.000","borough":"BROOKLYN","complaints":"417"}
+,{"day":"2025-02-08T00:00:00.000","borough":"MANHATTAN","complaints":"368"}
+,{"day":"2025-02-08T00:00:00.000","borough":"QUEENS","complaints":"180"}
+,{"day":"2025-02-08T00:00:00.000","borough":"STATEN ISLAND","complaints":"8"}
+,{"day":"2025-02-09T00:00:00.000","borough":"BRONX","complaints":"466"}
+,{"day":"2025-02-09T00:00:00.000","borough":"BROOKLYN","complaints":"344"}
+,{"day":"2025-02-09T00:00:00.000","borough":"MANHATTAN","complaints":"297"}
+,{"day":"2025-02-09T00:00:00.000","borough":"QUEENS","complaints":"163"}
+,{"day":"2025-02-09T00:00:00.000","borough":"STATEN ISLAND","complaints":"11"}
+,{"day":"2025-02-10T00:00:00.000","borough":"BRONX","complaints":"496"}
+,{"day":"2025-02-10T00:00:00.000","borough":"BROOKLYN","complaints":"345"}
+,{"day":"2025-02-10T00:00:00.000","borough":"MANHATTAN","complaints":"367"}
+,{"day":"2025-02-10T00:00:00.000","borough":"QUEENS","complaints":"182"}
+,{"day":"2025-02-10T00:00:00.000","borough":"STATEN ISLAND","complaints":"14"}
+,{"day":"2025-02-11T00:00:00.000","borough":"BRONX","complaints":"591"}
+,{"day":"2025-02-11T00:00:00.000","borough":"BROOKLYN","complaints":"424"}
+,{"day":"2025-02-11T00:00:00.000","borough":"MANHATTAN","complaints":"346"}
+,{"day":"2025-02-11T00:00:00.000","borough":"QUEENS","complaints":"203"}
+,{"day":"2025-02-11T00:00:00.000","borough":"STATEN ISLAND","complaints":"12"}
+,{"day":"2025-02-12T00:00:00.000","borough":"BRONX","complaints":"530"}
+,{"day":"2025-02-12T00:00:00.000","borough":"BROOKLYN","complaints":"350"}
+,{"day":"2025-02-12T00:00:00.000","borough":"MANHATTAN","complaints":"458"}
+,{"day":"2025-02-12T00:00:00.000","borough":"QUEENS","complaints":"206"}
+,{"day":"2025-02-12T00:00:00.000","borough":"STATEN ISLAND","complaints":"26"}
+,{"day":"2025-02-13T00:00:00.000","borough":"BRONX","complaints":"440"}
+,{"day":"2025-02-13T00:00:00.000","borough":"BROOKLYN","complaints":"310"}
+,{"day":"2025-02-13T00:00:00.000","borough":"MANHATTAN","complaints":"336"}
+,{"day":"2025-02-13T00:00:00.000","borough":"QUEENS","complaints":"160"}
+,{"day":"2025-02-13T00:00:00.000","borough":"STATEN ISLAND","complaints":"19"}
+,{"day":"2025-02-14T00:00:00.000","borough":"BRONX","complaints":"441"}
+,{"day":"2025-02-14T00:00:00.000","borough":"BROOKLYN","complaints":"351"}
+,{"day":"2025-02-14T00:00:00.000","borough":"MANHATTAN","complaints":"350"}
+,{"day":"2025-02-14T00:00:00.000","borough":"QUEENS","complaints":"128"}
+,{"day":"2025-02-14T00:00:00.000","borough":"STATEN ISLAND","complaints":"12"}
+,{"day":"2025-02-15T00:00:00.000","borough":"BRONX","complaints":"485"}
+,{"day":"2025-02-15T00:00:00.000","borough":"BROOKLYN","complaints":"358"}
+,{"day":"2025-02-15T00:00:00.000","borough":"MANHATTAN","complaints":"386"}
+,{"day":"2025-02-15T00:00:00.000","borough":"QUEENS","complaints":"142"}
+,{"day":"2025-02-15T00:00:00.000","borough":"STATEN ISLAND","complaints":"11"}
+,{"day":"2025-02-16T00:00:00.000","borough":"BRONX","complaints":"432"}
+,{"day":"2025-02-16T00:00:00.000","borough":"BROOKLYN","complaints":"286"}
+,{"day":"2025-02-16T00:00:00.000","borough":"MANHATTAN","complaints":"317"}
+,{"day":"2025-02-16T00:00:00.000","borough":"QUEENS","complaints":"146"}
+,{"day":"2025-02-16T00:00:00.000","borough":"STATEN ISLAND","complaints":"10"}
+,{"day":"2025-02-17T00:00:00.000","borough":"BRONX","complaints":"720"}
+,{"day":"2025-02-17T00:00:00.000","borough":"BROOKLYN","complaints":"490"}
+,{"day":"2025-02-17T00:00:00.000","borough":"MANHATTAN","complaints":"410"}
+,{"day":"2025-02-17T00:00:00.000","borough":"QUEENS","complaints":"301"}
+,{"day":"2025-02-17T00:00:00.000","borough":"STATEN ISLAND","complaints":"20"}
+,{"day":"2025-02-18T00:00:00.000","borough":"BRONX","complaints":"975"}
+,{"day":"2025-02-18T00:00:00.000","borough":"BROOKLYN","complaints":"624"}
+,{"day":"2025-02-18T00:00:00.000","borough":"MANHATTAN","complaints":"532"}
+,{"day":"2025-02-18T00:00:00.000","borough":"QUEENS","complaints":"380"}
+,{"day":"2025-02-18T00:00:00.000","borough":"STATEN ISLAND","complaints":"15"}
+,{"day":"2025-02-19T00:00:00.000","borough":"BRONX","complaints":"891"}
+,{"day":"2025-02-19T00:00:00.000","borough":"BROOKLYN","complaints":"632"}
+,{"day":"2025-02-19T00:00:00.000","borough":"MANHATTAN","complaints":"513"}
+,{"day":"2025-02-19T00:00:00.000","borough":"QUEENS","complaints":"330"}
+,{"day":"2025-02-19T00:00:00.000","borough":"STATEN ISLAND","complaints":"17"}
+,{"day":"2025-02-20T00:00:00.000","borough":"BRONX","complaints":"840"}
+,{"day":"2025-02-20T00:00:00.000","borough":"BROOKLYN","complaints":"508"}
+,{"day":"2025-02-20T00:00:00.000","borough":"MANHATTAN","complaints":"473"}
+,{"day":"2025-02-20T00:00:00.000","borough":"QUEENS","complaints":"279"}
+,{"day":"2025-02-20T00:00:00.000","borough":"STATEN ISLAND","complaints":"19"}
+,{"day":"2025-02-21T00:00:00.000","borough":"BRONX","complaints":"668"}
+,{"day":"2025-02-21T00:00:00.000","borough":"BROOKLYN","complaints":"501"}
+,{"day":"2025-02-21T00:00:00.000","borough":"MANHATTAN","complaints":"454"}
+,{"day":"2025-02-21T00:00:00.000","borough":"QUEENS","complaints":"301"}
+,{"day":"2025-02-21T00:00:00.000","borough":"STATEN ISLAND","complaints":"25"}
+,{"day":"2025-02-22T00:00:00.000","borough":"BRONX","complaints":"526"}
+,{"day":"2025-02-22T00:00:00.000","borough":"BROOKLYN","complaints":"373"}
+,{"day":"2025-02-22T00:00:00.000","borough":"MANHATTAN","complaints":"333"}
+,{"day":"2025-02-22T00:00:00.000","borough":"QUEENS","complaints":"183"}
+,{"day":"2025-02-22T00:00:00.000","borough":"STATEN ISLAND","complaints":"13"}
+,{"day":"2025-02-23T00:00:00.000","borough":"BRONX","complaints":"451"}
+,{"day":"2025-02-23T00:00:00.000","borough":"BROOKLYN","complaints":"271"}
+,{"day":"2025-02-23T00:00:00.000","borough":"MANHATTAN","complaints":"225"}
+,{"day":"2025-02-23T00:00:00.000","borough":"QUEENS","complaints":"156"}
+,{"day":"2025-02-23T00:00:00.000","borough":"STATEN ISLAND","complaints":"6"}
+,{"day":"2025-02-24T00:00:00.000","borough":"BRONX","complaints":"528"}
+,{"day":"2025-02-24T00:00:00.000","borough":"BROOKLYN","complaints":"236"}
+,{"day":"2025-02-24T00:00:00.000","borough":"MANHATTAN","complaints":"259"}
+,{"day":"2025-02-24T00:00:00.000","borough":"QUEENS","complaints":"113"}
+,{"day":"2025-02-24T00:00:00.000","borough":"STATEN ISLAND","complaints":"18"}
+,{"day":"2025-02-25T00:00:00.000","borough":"BRONX","complaints":"317"}
+,{"day":"2025-02-25T00:00:00.000","borough":"BROOKLYN","complaints":"198"}
+,{"day":"2025-02-25T00:00:00.000","borough":"MANHATTAN","complaints":"238"}
+,{"day":"2025-02-25T00:00:00.000","borough":"QUEENS","complaints":"115"}
+,{"day":"2025-02-25T00:00:00.000","borough":"STATEN ISLAND","complaints":"9"}
+,{"day":"2025-02-26T00:00:00.000","borough":"BRONX","complaints":"302"}
+,{"day":"2025-02-26T00:00:00.000","borough":"BROOKLYN","complaints":"191"}
+,{"day":"2025-02-26T00:00:00.000","borough":"MANHATTAN","complaints":"178"}
+,{"day":"2025-02-26T00:00:00.000","borough":"QUEENS","complaints":"91"}
+,{"day":"2025-02-26T00:00:00.000","borough":"STATEN ISLAND","complaints":"15"}
+,{"day":"2025-02-27T00:00:00.000","borough":"BRONX","complaints":"287"}
+,{"day":"2025-02-27T00:00:00.000","borough":"BROOKLYN","complaints":"204"}
+,{"day":"2025-02-27T00:00:00.000","borough":"MANHATTAN","complaints":"195"}
+,{"day":"2025-02-27T00:00:00.000","borough":"QUEENS","complaints":"93"}
+,{"day":"2025-02-27T00:00:00.000","borough":"STATEN ISLAND","complaints":"13"}
+,{"day":"2025-02-28T00:00:00.000","borough":"BRONX","complaints":"295"}
+,{"day":"2025-02-28T00:00:00.000","borough":"BROOKLYN","complaints":"180"}
+,{"day":"2025-02-28T00:00:00.000","borough":"MANHATTAN","complaints":"181"}
+,{"day":"2025-02-28T00:00:00.000","borough":"QUEENS","complaints":"118"}
+,{"day":"2025-02-28T00:00:00.000","borough":"STATEN ISLAND","complaints":"5"}
+,{"day":"2025-03-01T00:00:00.000","borough":"BRONX","complaints":"344"}
+,{"day":"2025-03-01T00:00:00.000","borough":"BROOKLYN","complaints":"205"}
+,{"day":"2025-03-01T00:00:00.000","borough":"MANHATTAN","complaints":"200"}
+,{"day":"2025-03-01T00:00:00.000","borough":"QUEENS","complaints":"109"}
+,{"day":"2025-03-01T00:00:00.000","borough":"STATEN ISLAND","complaints":"3"}
+,{"day":"2025-03-02T00:00:00.000","borough":"BRONX","complaints":"754"}
+,{"day":"2025-03-02T00:00:00.000","borough":"BROOKLYN","complaints":"501"}
+,{"day":"2025-03-02T00:00:00.000","borough":"MANHATTAN","complaints":"376"}
+,{"day":"2025-03-02T00:00:00.000","borough":"QUEENS","complaints":"190"}
+,{"day":"2025-03-02T00:00:00.000","borough":"STATEN ISLAND","complaints":"9"}
+,{"day":"2025-03-03T00:00:00.000","borough":"BRONX","complaints":"632"}
+,{"day":"2025-03-03T00:00:00.000","borough":"BROOKLYN","complaints":"403"}
+,{"day":"2025-03-03T00:00:00.000","borough":"MANHATTAN","complaints":"330"}
+,{"day":"2025-03-03T00:00:00.000","borough":"QUEENS","complaints":"208"}
+,{"day":"2025-03-03T00:00:00.000","borough":"STATEN ISLAND","complaints":"21"}
+,{"day":"2025-03-04T00:00:00.000","borough":"BRONX","complaints":"328"}
+,{"day":"2025-03-04T00:00:00.000","borough":"BROOKLYN","complaints":"250"}
+,{"day":"2025-03-04T00:00:00.000","borough":"MANHATTAN","complaints":"207"}
+,{"day":"2025-03-04T00:00:00.000","borough":"QUEENS","complaints":"115"}
+,{"day":"2025-03-04T00:00:00.000","borough":"STATEN ISLAND","complaints":"15"}
+,{"day":"2025-03-05T00:00:00.000","borough":"BRONX","complaints":"352"}
+,{"day":"2025-03-05T00:00:00.000","borough":"BROOKLYN","complaints":"257"}
+,{"day":"2025-03-05T00:00:00.000","borough":"MANHATTAN","complaints":"163"}
+,{"day":"2025-03-05T00:00:00.000","borough":"QUEENS","complaints":"132"}
+,{"day":"2025-03-05T00:00:00.000","borough":"STATEN ISLAND","complaints":"19"}
+,{"day":"2025-03-06T00:00:00.000","borough":"BRONX","complaints":"320"}
+,{"day":"2025-03-06T00:00:00.000","borough":"BROOKLYN","complaints":"269"}
+,{"day":"2025-03-06T00:00:00.000","borough":"MANHATTAN","complaints":"178"}
+,{"day":"2025-03-06T00:00:00.000","borough":"QUEENS","complaints":"151"}
+,{"day":"2025-03-06T00:00:00.000","borough":"STATEN ISLAND","complaints":"18"}
+,{"day":"2025-03-07T00:00:00.000","borough":"BRONX","complaints":"358"}
+,{"day":"2025-03-07T00:00:00.000","borough":"BROOKLYN","complaints":"264"}
+,{"day":"2025-03-07T00:00:00.000","borough":"MANHATTAN","complaints":"192"}
+,{"day":"2025-03-07T00:00:00.000","borough":"QUEENS","complaints":"144"}
+,{"day":"2025-03-07T00:00:00.000","borough":"STATEN ISLAND","complaints":"9"}
+,{"day":"2025-03-08T00:00:00.000","borough":"BRONX","complaints":"338"}
+,{"day":"2025-03-08T00:00:00.000","borough":"BROOKLYN","complaints":"194"}
+,{"day":"2025-03-08T00:00:00.000","borough":"MANHATTAN","complaints":"188"}
+,{"day":"2025-03-08T00:00:00.000","borough":"QUEENS","complaints":"98"}
+,{"day":"2025-03-08T00:00:00.000","borough":"STATEN ISLAND","complaints":"6"}
+,{"day":"2025-03-09T00:00:00.000","borough":"BRONX","complaints":"339"}
+,{"day":"2025-03-09T00:00:00.000","borough":"BROOKLYN","complaints":"185"}
+,{"day":"2025-03-09T00:00:00.000","borough":"MANHATTAN","complaints":"176"}
+,{"day":"2025-03-09T00:00:00.000","borough":"QUEENS","complaints":"97"}
+,{"day":"2025-03-09T00:00:00.000","borough":"STATEN ISLAND","complaints":"4"}
+,{"day":"2025-03-10T00:00:00.000","borough":"BRONX","complaints":"253"}
+,{"day":"2025-03-10T00:00:00.000","borough":"BROOKLYN","complaints":"133"}
+,{"day":"2025-03-10T00:00:00.000","borough":"MANHATTAN","complaints":"139"}
+,{"day":"2025-03-10T00:00:00.000","borough":"QUEENS","complaints":"61"}
+,{"day":"2025-03-10T00:00:00.000","borough":"STATEN ISLAND","complaints":"3"}
+,{"day":"2025-03-11T00:00:00.000","borough":"BRONX","complaints":"204"}
+,{"day":"2025-03-11T00:00:00.000","borough":"BROOKLYN","complaints":"164"}
+,{"day":"2025-03-11T00:00:00.000","borough":"MANHATTAN","complaints":"186"}
+,{"day":"2025-03-11T00:00:00.000","borough":"QUEENS","complaints":"96"}
+,{"day":"2025-03-11T00:00:00.000","borough":"STATEN ISLAND","complaints":"3"}
+,{"day":"2025-03-12T00:00:00.000","borough":"BRONX","complaints":"322"}
+,{"day":"2025-03-12T00:00:00.000","borough":"BROOKLYN","complaints":"203"}
+,{"day":"2025-03-12T00:00:00.000","borough":"MANHATTAN","complaints":"194"}
+,{"day":"2025-03-12T00:00:00.000","borough":"QUEENS","complaints":"131"}
+,{"day":"2025-03-12T00:00:00.000","borough":"STATEN ISLAND","complaints":"7"}
+,{"day":"2025-03-13T00:00:00.000","borough":"BRONX","complaints":"374"}
+,{"day":"2025-03-13T00:00:00.000","borough":"BROOKLYN","complaints":"256"}
+,{"day":"2025-03-13T00:00:00.000","borough":"MANHATTAN","complaints":"176"}
+,{"day":"2025-03-13T00:00:00.000","borough":"QUEENS","complaints":"115"}
+,{"day":"2025-03-13T00:00:00.000","borough":"STATEN ISLAND","complaints":"25"}
+,{"day":"2025-03-14T00:00:00.000","borough":"BRONX","complaints":"277"}
+,{"day":"2025-03-14T00:00:00.000","borough":"BROOKLYN","complaints":"207"}
+,{"day":"2025-03-14T00:00:00.000","borough":"MANHATTAN","complaints":"180"}
+,{"day":"2025-03-14T00:00:00.000","borough":"QUEENS","complaints":"89"}
+,{"day":"2025-03-14T00:00:00.000","borough":"STATEN ISLAND","complaints":"16"}
+,{"day":"2025-03-15T00:00:00.000","borough":"BRONX","complaints":"320"}
+,{"day":"2025-03-15T00:00:00.000","borough":"BROOKLYN","complaints":"252"}
+,{"day":"2025-03-15T00:00:00.000","borough":"MANHATTAN","complaints":"185"}
+,{"day":"2025-03-15T00:00:00.000","borough":"QUEENS","complaints":"139"}
+,{"day":"2025-03-15T00:00:00.000","borough":"STATEN ISLAND","complaints":"16"}
+,{"day":"2025-03-16T00:00:00.000","borough":"BRONX","complaints":"85"}
+,{"day":"2025-03-16T00:00:00.000","borough":"BROOKLYN","complaints":"96"}
+,{"day":"2025-03-16T00:00:00.000","borough":"MANHATTAN","complaints":"79"}
+,{"day":"2025-03-16T00:00:00.000","borough":"QUEENS","complaints":"45"}
+,{"day":"2025-03-16T00:00:00.000","borough":"STATEN ISLAND","complaints":"7"}
+,{"day":"2025-03-17T00:00:00.000","borough":"BRONX","complaints":"370"}
+,{"day":"2025-03-17T00:00:00.000","borough":"BROOKLYN","complaints":"301"}
+,{"day":"2025-03-17T00:00:00.000","borough":"MANHATTAN","complaints":"290"}
+,{"day":"2025-03-17T00:00:00.000","borough":"QUEENS","complaints":"195"}
+,{"day":"2025-03-17T00:00:00.000","borough":"STATEN ISLAND","complaints":"21"}
+,{"day":"2025-03-18T00:00:00.000","borough":"BRONX","complaints":"283"}
+,{"day":"2025-03-18T00:00:00.000","borough":"BROOKLYN","complaints":"202"}
+,{"day":"2025-03-18T00:00:00.000","borough":"MANHATTAN","complaints":"228"}
+,{"day":"2025-03-18T00:00:00.000","borough":"QUEENS","complaints":"174"}
+,{"day":"2025-03-18T00:00:00.000","borough":"STATEN ISLAND","complaints":"9"}
+,{"day":"2025-03-19T00:00:00.000","borough":"BRONX","complaints":"246"}
+,{"day":"2025-03-19T00:00:00.000","borough":"BROOKLYN","complaints":"196"}
+,{"day":"2025-03-19T00:00:00.000","borough":"MANHATTAN","complaints":"135"}
+,{"day":"2025-03-19T00:00:00.000","borough":"QUEENS","complaints":"57"}
+,{"day":"2025-03-19T00:00:00.000","borough":"STATEN ISLAND","complaints":"13"}
+,{"day":"2025-03-20T00:00:00.000","borough":"BRONX","complaints":"284"}
+,{"day":"2025-03-20T00:00:00.000","borough":"BROOKLYN","complaints":"231"}
+,{"day":"2025-03-20T00:00:00.000","borough":"MANHATTAN","complaints":"180"}
+,{"day":"2025-03-20T00:00:00.000","borough":"QUEENS","complaints":"123"}
+,{"day":"2025-03-20T00:00:00.000","borough":"STATEN ISLAND","complaints":"10"}
+,{"day":"2025-03-21T00:00:00.000","borough":"BRONX","complaints":"291"}
+,{"day":"2025-03-21T00:00:00.000","borough":"BROOKLYN","complaints":"226"}
+,{"day":"2025-03-21T00:00:00.000","borough":"MANHATTAN","complaints":"216"}
+,{"day":"2025-03-21T00:00:00.000","borough":"QUEENS","complaints":"122"}
+,{"day":"2025-03-21T00:00:00.000","borough":"STATEN ISLAND","complaints":"8"}
+,{"day":"2025-03-22T00:00:00.000","borough":"BRONX","complaints":"220"}
+,{"day":"2025-03-22T00:00:00.000","borough":"BROOKLYN","complaints":"159"}
+,{"day":"2025-03-22T00:00:00.000","borough":"MANHATTAN","complaints":"133"}
+,{"day":"2025-03-22T00:00:00.000","borough":"QUEENS","complaints":"66"}
+,{"day":"2025-03-22T00:00:00.000","borough":"STATEN ISLAND","complaints":"7"}
+,{"day":"2025-03-23T00:00:00.000","borough":"BRONX","complaints":"347"}
+,{"day":"2025-03-23T00:00:00.000","borough":"BROOKLYN","complaints":"288"}
+,{"day":"2025-03-23T00:00:00.000","borough":"MANHATTAN","complaints":"229"}
+,{"day":"2025-03-23T00:00:00.000","borough":"QUEENS","complaints":"160"}
+,{"day":"2025-03-23T00:00:00.000","borough":"STATEN ISLAND","complaints":"11"}
+,{"day":"2025-03-24T00:00:00.000","borough":"BRONX","complaints":"300"}
+,{"day":"2025-03-24T00:00:00.000","borough":"BROOKLYN","complaints":"305"}
+,{"day":"2025-03-24T00:00:00.000","borough":"MANHATTAN","complaints":"210"}
+,{"day":"2025-03-24T00:00:00.000","borough":"QUEENS","complaints":"116"}
+,{"day":"2025-03-24T00:00:00.000","borough":"STATEN ISLAND","complaints":"12"}
+,{"day":"2025-03-25T00:00:00.000","borough":"BRONX","complaints":"213"}
+,{"day":"2025-03-25T00:00:00.000","borough":"BROOKLYN","complaints":"134"}
+,{"day":"2025-03-25T00:00:00.000","borough":"MANHATTAN","complaints":"157"}
+,{"day":"2025-03-25T00:00:00.000","borough":"QUEENS","complaints":"77"}
+,{"day":"2025-03-25T00:00:00.000","borough":"STATEN ISLAND","complaints":"13"}
+,{"day":"2025-03-26T00:00:00.000","borough":"BRONX","complaints":"278"}
+,{"day":"2025-03-26T00:00:00.000","borough":"BROOKLYN","complaints":"219"}
+,{"day":"2025-03-26T00:00:00.000","borough":"MANHATTAN","complaints":"167"}
+,{"day":"2025-03-26T00:00:00.000","borough":"QUEENS","complaints":"113"}
+,{"day":"2025-03-26T00:00:00.000","borough":"STATEN ISLAND","complaints":"24"}
+,{"day":"2025-03-27T00:00:00.000","borough":"BRONX","complaints":"336"}
+,{"day":"2025-03-27T00:00:00.000","borough":"BROOKLYN","complaints":"261"}
+,{"day":"2025-03-27T00:00:00.000","borough":"MANHATTAN","complaints":"168"}
+,{"day":"2025-03-27T00:00:00.000","borough":"QUEENS","complaints":"104"}
+,{"day":"2025-03-27T00:00:00.000","borough":"STATEN ISLAND","complaints":"22"}
+,{"day":"2025-03-28T00:00:00.000","borough":"BRONX","complaints":"194"}
+,{"day":"2025-03-28T00:00:00.000","borough":"BROOKLYN","complaints":"151"}
+,{"day":"2025-03-28T00:00:00.000","borough":"MANHATTAN","complaints":"140"}
+,{"day":"2025-03-28T00:00:00.000","borough":"QUEENS","complaints":"68"}
+,{"day":"2025-03-28T00:00:00.000","borough":"STATEN ISLAND","complaints":"11"}
+,{"day":"2025-03-29T00:00:00.000","borough":"BRONX","complaints":"177"}
+,{"day":"2025-03-29T00:00:00.000","borough":"BROOKLYN","complaints":"92"}
+,{"day":"2025-03-29T00:00:00.000","borough":"MANHATTAN","complaints":"103"}
+,{"day":"2025-03-29T00:00:00.000","borough":"QUEENS","complaints":"42"}
+,{"day":"2025-03-29T00:00:00.000","borough":"STATEN ISLAND","complaints":"11"}
+,{"day":"2025-03-30T00:00:00.000","borough":"BRONX","complaints":"353"}
+,{"day":"2025-03-30T00:00:00.000","borough":"BROOKLYN","complaints":"188"}
+,{"day":"2025-03-30T00:00:00.000","borough":"MANHATTAN","complaints":"186"}
+,{"day":"2025-03-30T00:00:00.000","borough":"QUEENS","complaints":"147"}
+,{"day":"2025-03-30T00:00:00.000","borough":"STATEN ISLAND","complaints":"11"}
+,{"day":"2025-03-31T00:00:00.000","borough":"BRONX","complaints":"165"}
+,{"day":"2025-03-31T00:00:00.000","borough":"BROOKLYN","complaints":"124"}
+,{"day":"2025-03-31T00:00:00.000","borough":"MANHATTAN","complaints":"113"}
+,{"day":"2025-03-31T00:00:00.000","borough":"QUEENS","complaints":"47"}
+,{"day":"2025-03-31T00:00:00.000","borough":"STATEN ISLAND","complaints":"4"}
+,{"day":"2025-04-01T00:00:00.000","borough":"BRONX","complaints":"261"}
+,{"day":"2025-04-01T00:00:00.000","borough":"BROOKLYN","complaints":"195"}
+,{"day":"2025-04-01T00:00:00.000","borough":"MANHATTAN","complaints":"224"}
+,{"day":"2025-04-01T00:00:00.000","borough":"QUEENS","complaints":"63"}
+,{"day":"2025-04-01T00:00:00.000","borough":"STATEN ISLAND","complaints":"6"}
+,{"day":"2025-04-02T00:00:00.000","borough":"BRONX","complaints":"368"}
+,{"day":"2025-04-02T00:00:00.000","borough":"BROOKLYN","complaints":"299"}
+,{"day":"2025-04-02T00:00:00.000","borough":"MANHATTAN","complaints":"278"}
+,{"day":"2025-04-02T00:00:00.000","borough":"QUEENS","complaints":"132"}
+,{"day":"2025-04-02T00:00:00.000","borough":"STATEN ISLAND","complaints":"12"}
+,{"day":"2025-04-03T00:00:00.000","borough":"BRONX","complaints":"171"}
+,{"day":"2025-04-03T00:00:00.000","borough":"BROOKLYN","complaints":"141"}
+,{"day":"2025-04-03T00:00:00.000","borough":"MANHATTAN","complaints":"129"}
+,{"day":"2025-04-03T00:00:00.000","borough":"QUEENS","complaints":"55"}
+,{"day":"2025-04-03T00:00:00.000","borough":"STATEN ISLAND","complaints":"10"}
+,{"day":"2025-04-04T00:00:00.000","borough":"BRONX","complaints":"116"}
+,{"day":"2025-04-04T00:00:00.000","borough":"BROOKLYN","complaints":"78"}
+,{"day":"2025-04-04T00:00:00.000","borough":"MANHATTAN","complaints":"69"}
+,{"day":"2025-04-04T00:00:00.000","borough":"QUEENS","complaints":"25"}
+,{"day":"2025-04-04T00:00:00.000","borough":"STATEN ISLAND","complaints":"4"}
+,{"day":"2025-04-05T00:00:00.000","borough":"BRONX","complaints":"246"}
+,{"day":"2025-04-05T00:00:00.000","borough":"BROOKLYN","complaints":"220"}
+,{"day":"2025-04-05T00:00:00.000","borough":"MANHATTAN","complaints":"200"}
+,{"day":"2025-04-05T00:00:00.000","borough":"QUEENS","complaints":"95"}
+,{"day":"2025-04-05T00:00:00.000","borough":"STATEN ISLAND","complaints":"5"}
+,{"day":"2025-04-06T00:00:00.000","borough":"BRONX","complaints":"204"}
+,{"day":"2025-04-06T00:00:00.000","borough":"BROOKLYN","complaints":"179"}
+,{"day":"2025-04-06T00:00:00.000","borough":"MANHATTAN","complaints":"143"}
+,{"day":"2025-04-06T00:00:00.000","borough":"QUEENS","complaints":"96"}
+,{"day":"2025-04-06T00:00:00.000","borough":"STATEN ISLAND","complaints":"4"}
+,{"day":"2025-04-07T00:00:00.000","borough":"BRONX","complaints":"294"}
+,{"day":"2025-04-07T00:00:00.000","borough":"BROOKLYN","complaints":"270"}
+,{"day":"2025-04-07T00:00:00.000","borough":"MANHATTAN","complaints":"278"}
+,{"day":"2025-04-07T00:00:00.000","borough":"QUEENS","complaints":"142"}
+,{"day":"2025-04-07T00:00:00.000","borough":"STATEN ISLAND","complaints":"12"}
+,{"day":"2025-04-08T00:00:00.000","borough":"BRONX","complaints":"392"}
+,{"day":"2025-04-08T00:00:00.000","borough":"BROOKLYN","complaints":"284"}
+,{"day":"2025-04-08T00:00:00.000","borough":"MANHATTAN","complaints":"309"}
+,{"day":"2025-04-08T00:00:00.000","borough":"QUEENS","complaints":"170"}
+,{"day":"2025-04-08T00:00:00.000","borough":"STATEN ISLAND","complaints":"3"}
+,{"day":"2025-04-09T00:00:00.000","borough":"BRONX","complaints":"378"}
+,{"day":"2025-04-09T00:00:00.000","borough":"BROOKLYN","complaints":"368"}
+,{"day":"2025-04-09T00:00:00.000","borough":"MANHATTAN","complaints":"284"}
+,{"day":"2025-04-09T00:00:00.000","borough":"QUEENS","complaints":"147"}
+,{"day":"2025-04-09T00:00:00.000","borough":"STATEN ISLAND","complaints":"6"}
+,{"day":"2025-04-10T00:00:00.000","borough":"BRONX","complaints":"286"}
+,{"day":"2025-04-10T00:00:00.000","borough":"BROOKLYN","complaints":"219"}
+,{"day":"2025-04-10T00:00:00.000","borough":"MANHATTAN","complaints":"208"}
+,{"day":"2025-04-10T00:00:00.000","borough":"QUEENS","complaints":"127"}
+,{"day":"2025-04-10T00:00:00.000","borough":"STATEN ISLAND","complaints":"7"}
+,{"day":"2025-04-11T00:00:00.000","borough":"BRONX","complaints":"279"}
+,{"day":"2025-04-11T00:00:00.000","borough":"BROOKLYN","complaints":"235"}
+,{"day":"2025-04-11T00:00:00.000","borough":"MANHATTAN","complaints":"214"}
+,{"day":"2025-04-11T00:00:00.000","borough":"QUEENS","complaints":"94"}
+,{"day":"2025-04-11T00:00:00.000","borough":"STATEN ISLAND","complaints":"8"}
+,{"day":"2025-04-12T00:00:00.000","borough":"BRONX","complaints":"318"}
+,{"day":"2025-04-12T00:00:00.000","borough":"BROOKLYN","complaints":"261"}
+,{"day":"2025-04-12T00:00:00.000","borough":"MANHATTAN","complaints":"196"}
+,{"day":"2025-04-12T00:00:00.000","borough":"QUEENS","complaints":"113"}
+,{"day":"2025-04-12T00:00:00.000","borough":"STATEN ISLAND","complaints":"21"}
+,{"day":"2025-04-13T00:00:00.000","borough":"BRONX","complaints":"234"}
+,{"day":"2025-04-13T00:00:00.000","borough":"BROOKLYN","complaints":"149"}
+,{"day":"2025-04-13T00:00:00.000","borough":"MANHATTAN","complaints":"152"}
+,{"day":"2025-04-13T00:00:00.000","borough":"QUEENS","complaints":"94"}
+,{"day":"2025-04-13T00:00:00.000","borough":"STATEN ISLAND","complaints":"22"}
+,{"day":"2025-04-14T00:00:00.000","borough":"BRONX","complaints":"207"}
+,{"day":"2025-04-14T00:00:00.000","borough":"BROOKLYN","complaints":"154"}
+,{"day":"2025-04-14T00:00:00.000","borough":"MANHATTAN","complaints":"125"}
+,{"day":"2025-04-14T00:00:00.000","borough":"QUEENS","complaints":"49"}
+,{"day":"2025-04-14T00:00:00.000","borough":"STATEN ISLAND","complaints":"2"}
+,{"day":"2025-04-15T00:00:00.000","borough":"BRONX","complaints":"171"}
+,{"day":"2025-04-15T00:00:00.000","borough":"BROOKLYN","complaints":"127"}
+,{"day":"2025-04-15T00:00:00.000","borough":"MANHATTAN","complaints":"101"}
+,{"day":"2025-04-15T00:00:00.000","borough":"QUEENS","complaints":"58"}
+,{"day":"2025-04-15T00:00:00.000","borough":"STATEN ISLAND","complaints":"3"}
+,{"day":"2025-04-16T00:00:00.000","borough":"BRONX","complaints":"323"}
+,{"day":"2025-04-16T00:00:00.000","borough":"BROOKLYN","complaints":"213"}
+,{"day":"2025-04-16T00:00:00.000","borough":"MANHATTAN","complaints":"220"}
+,{"day":"2025-04-16T00:00:00.000","borough":"QUEENS","complaints":"98"}
+,{"day":"2025-04-16T00:00:00.000","borough":"STATEN ISLAND","complaints":"2"}
+,{"day":"2025-04-17T00:00:00.000","borough":"BRONX","complaints":"155"}
+,{"day":"2025-04-17T00:00:00.000","borough":"BROOKLYN","complaints":"134"}
+,{"day":"2025-04-17T00:00:00.000","borough":"MANHATTAN","complaints":"170"}
+,{"day":"2025-04-17T00:00:00.000","borough":"QUEENS","complaints":"60"}
+,{"day":"2025-04-17T00:00:00.000","borough":"STATEN ISLAND","complaints":"8"}
+,{"day":"2025-04-18T00:00:00.000","borough":"BRONX","complaints":"174"}
+,{"day":"2025-04-18T00:00:00.000","borough":"BROOKLYN","complaints":"81"}
+,{"day":"2025-04-18T00:00:00.000","borough":"MANHATTAN","complaints":"108"}
+,{"day":"2025-04-18T00:00:00.000","borough":"QUEENS","complaints":"50"}
+,{"day":"2025-04-18T00:00:00.000","borough":"STATEN ISLAND","complaints":"2"}
+,{"day":"2025-04-19T00:00:00.000","borough":"BRONX","complaints":"98"}
+,{"day":"2025-04-19T00:00:00.000","borough":"BROOKLYN","complaints":"62"}
+,{"day":"2025-04-19T00:00:00.000","borough":"MANHATTAN","complaints":"55"}
+,{"day":"2025-04-19T00:00:00.000","borough":"QUEENS","complaints":"23"}
+,{"day":"2025-04-19T00:00:00.000","borough":"STATEN ISLAND","complaints":"3"}
+,{"day":"2025-04-20T00:00:00.000","borough":"BRONX","complaints":"78"}
+,{"day":"2025-04-20T00:00:00.000","borough":"BROOKLYN","complaints":"58"}
+,{"day":"2025-04-20T00:00:00.000","borough":"MANHATTAN","complaints":"49"}
+,{"day":"2025-04-20T00:00:00.000","borough":"QUEENS","complaints":"22"}
+,{"day":"2025-04-20T00:00:00.000","borough":"STATEN ISLAND","complaints":"4"}
+,{"day":"2025-04-21T00:00:00.000","borough":"BRONX","complaints":"195"}
+,{"day":"2025-04-21T00:00:00.000","borough":"BROOKLYN","complaints":"128"}
+,{"day":"2025-04-21T00:00:00.000","borough":"MANHATTAN","complaints":"146"}
+,{"day":"2025-04-21T00:00:00.000","borough":"QUEENS","complaints":"53"}
+,{"day":"2025-04-21T00:00:00.000","borough":"STATEN ISLAND","complaints":"14"}
+,{"day":"2025-04-22T00:00:00.000","borough":"BRONX","complaints":"135"}
+,{"day":"2025-04-22T00:00:00.000","borough":"BROOKLYN","complaints":"76"}
+,{"day":"2025-04-22T00:00:00.000","borough":"MANHATTAN","complaints":"88"}
+,{"day":"2025-04-22T00:00:00.000","borough":"QUEENS","complaints":"39"}
+,{"day":"2025-04-22T00:00:00.000","borough":"STATEN ISLAND","complaints":"4"}
+,{"day":"2025-04-23T00:00:00.000","borough":"BRONX","complaints":"116"}
+,{"day":"2025-04-23T00:00:00.000","borough":"BROOKLYN","complaints":"46"}
+,{"day":"2025-04-23T00:00:00.000","borough":"MANHATTAN","complaints":"72"}
+,{"day":"2025-04-23T00:00:00.000","borough":"QUEENS","complaints":"26"}
+,{"day":"2025-04-23T00:00:00.000","borough":"STATEN ISLAND","complaints":"6"}
+,{"day":"2025-04-24T00:00:00.000","borough":"BRONX","complaints":"94"}
+,{"day":"2025-04-24T00:00:00.000","borough":"BROOKLYN","complaints":"36"}
+,{"day":"2025-04-24T00:00:00.000","borough":"MANHATTAN","complaints":"62"}
+,{"day":"2025-04-24T00:00:00.000","borough":"QUEENS","complaints":"20"}
+,{"day":"2025-04-24T00:00:00.000","borough":"STATEN ISLAND","complaints":"4"}
+,{"day":"2025-04-25T00:00:00.000","borough":"BRONX","complaints":"74"}
+,{"day":"2025-04-25T00:00:00.000","borough":"BROOKLYN","complaints":"53"}
+,{"day":"2025-04-25T00:00:00.000","borough":"MANHATTAN","complaints":"60"}
+,{"day":"2025-04-25T00:00:00.000","borough":"QUEENS","complaints":"17"}
+,{"day":"2025-04-25T00:00:00.000","borough":"STATEN ISLAND","complaints":"2"}
+,{"day":"2025-04-26T00:00:00.000","borough":"BRONX","complaints":"79"}
+,{"day":"2025-04-26T00:00:00.000","borough":"BROOKLYN","complaints":"49"}
+,{"day":"2025-04-26T00:00:00.000","borough":"MANHATTAN","complaints":"68"}
+,{"day":"2025-04-26T00:00:00.000","borough":"QUEENS","complaints":"16"}
+,{"day":"2025-04-26T00:00:00.000","borough":"STATEN ISLAND","complaints":"1"}
+,{"day":"2025-04-27T00:00:00.000","borough":"BRONX","complaints":"167"}
+,{"day":"2025-04-27T00:00:00.000","borough":"BROOKLYN","complaints":"100"}
+,{"day":"2025-04-27T00:00:00.000","borough":"MANHATTAN","complaints":"124"}
+,{"day":"2025-04-27T00:00:00.000","borough":"QUEENS","complaints":"34"}
+,{"day":"2025-04-27T00:00:00.000","borough":"STATEN ISLAND","complaints":"4"}
+,{"day":"2025-04-28T00:00:00.000","borough":"BRONX","complaints":"105"}
+,{"day":"2025-04-28T00:00:00.000","borough":"BROOKLYN","complaints":"66"}
+,{"day":"2025-04-28T00:00:00.000","borough":"MANHATTAN","complaints":"91"}
+,{"day":"2025-04-28T00:00:00.000","borough":"QUEENS","complaints":"43"}
+,{"day":"2025-04-28T00:00:00.000","borough":"STATEN ISLAND","complaints":"7"}
+,{"day":"2025-04-29T00:00:00.000","borough":"BRONX","complaints":"65"}
+,{"day":"2025-04-29T00:00:00.000","borough":"BROOKLYN","complaints":"57"}
+,{"day":"2025-04-29T00:00:00.000","borough":"MANHATTAN","complaints":"83"}
+,{"day":"2025-04-29T00:00:00.000","borough":"QUEENS","complaints":"31"}
+,{"day":"2025-04-29T00:00:00.000","borough":"STATEN ISLAND","complaints":"4"}
+,{"day":"2025-04-30T00:00:00.000","borough":"BRONX","complaints":"58"}
+,{"day":"2025-04-30T00:00:00.000","borough":"BROOKLYN","complaints":"57"}
+,{"day":"2025-04-30T00:00:00.000","borough":"MANHATTAN","complaints":"63"}
+,{"day":"2025-04-30T00:00:00.000","borough":"QUEENS","complaints":"33"}
+,{"day":"2025-04-30T00:00:00.000","borough":"STATEN ISLAND","complaints":"4"}]

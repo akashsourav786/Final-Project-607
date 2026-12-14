@@ -1,0 +1,2 @@
+days,complete_days,total_requests,daily_mean,daily_median,daily_min,daily_max,temperature_min_c,temperature_max_c,spearman_rho,month_adjusted_rank_correlation,complaint_lag1_acf
+212,212,272964,1287.5660377358479,1099,114,5313,-9.35,22.25,-0.866074690886814,-0.8440949121117625,0.8161731421219726

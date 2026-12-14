@@ -1,0 +1,259 @@
+---
+title: "Cold Weather and NYC Heating Complaints"
+subtitle: "A reproducible study of reported service demand, October 2024-April 2025"
+author: "Akash Sourav"
+format:
+  html:
+    theme: cosmo
+    toc: true
+    toc-depth: 2
+    code-fold: true
+    code-tools: true
+    embed-resources: true
+    number-sections: true
+execute:
+  echo: true
+  warning: false
+  message: false
+  error: false
+fig-width: 9
+fig-height: 5
+---
+
+```{r}
+#| label: setup
+#| include: false
+source("R/pipeline.R")
+p <- run_project()
+s <- p$results$summary
+ci7 <- subset(p$results$intervals, block_days == 7)
+fmt <- function(x) format(round(x), big.mark = ",", scientific = FALSE, trim = TRUE)
+num <- function(x, digits = 3) formatC(x, digits = digits, format = "f")
+direction <- if (s$spearman_rho < 0) "lower" else "higher"
+top_borough <- p$results$borough_totals$borough[1]
+manifest <- jsonlite::fromJSON("data/raw/manifest.json")
+retrieval <- substr(manifest$sources$nyc_daily$retrieved_utc, 1, 10)
+```
+
+## Motivation and research question
+
+Heating and hot-water complaints provide a record of reported housing-service demand. Combining those requests with outdoor weather can help describe when reported demand is higher and support planning for seasonal workloads.
+
+**Research question:** How is daily outdoor temperature associated with the number of NYC 311 heating and hot-water requests during October 1, 2024-April 30, 2025?
+
+This project studies one completed season, with one citywide observation per day. Borough totals provide additional context. The analysis concerns service requests; a request is not necessarily a unique household, building, or confirmed housing violation.
+
+## Data sources and acquisition
+
+The two input types are an official **web API returning JSON** and an official **weather CSV export**. These are independently collected datasets, not different exports of a single dataset.
+
+| Source | Input | Selection | Role |
+|---|---|---|---|
+| [NYC Open Data: 311 Service Requests from 2020 to Present](https://data.cityofnewyork.us/Social-Services/311-Service-Requests-from-2020-to-Present/erm2-nwe9) | JSON API | `HEAT/HOT WATER`; local creation date within the study period | Daily request counts by borough |
+| [NOAA NCEI Daily Summaries](https://www.ncei.noaa.gov/access/search/data-search/daily-summaries/) | CSV | Central Park station `USW00094728`; daily `TMAX` and `TMIN`; metric units | Daily temperature observations |
+
+The source snapshots were retrieved on **`r retrieval`**. Exact query URLs, retrieval timestamps, filters, and SHA-256 checksums are recorded in `data/raw/manifest.json`.
+
+`scripts/01-acquire.R` retrieves the data. A server-side SoQL query counts distinct request identifiers by local date and borough; a separate total-count query checks the aggregate. This avoids downloading hundreds of thousands of individual records or retaining residential addresses. The query uses an explicit limit of 10,000 groups, checks that the response falls below it, and includes April 30 by using May 1 as an exclusive upper bound. See the [Socrata query documentation](https://dev.socrata.com/docs/queries/) for the query language.
+
+NOAA's [Access Data Service](https://www.ncei.noaa.gov/access/search/documentation/data-service/) exports the requested dates and fields as CSV. The acquisition script requests metric units and includes quality attributes. Both raw responses remain unchanged in the submitted repository. Rebuilding the analysis uses only those local files; refreshing them is a separate, deliberate operation.
+
+::: {.callout-note}
+The CSV source and JSON API demonstrate different input types. The weather CSV is downloaded through NOAA's export service. The instructor determines whether this combination meets the course's source-type requirement.
+:::
+
+## Workflow and transformations
+
+The project follows **obtain, scrub, explore, analyze, and communicate**:
+
+1. **Obtain:** preserve the official JSON and CSV responses and provenance.
+2. **Scrub:** convert dates and counts; standardize borough names; flag missing or questionable weather observations.
+3. **Combine:** build a complete daily calendar and join the sources by date with a one-to-one relationship check.
+4. **Explore and analyze:** inspect coverage and distributions; calculate rank correlations; explore uncertainty with time-series resampling.
+5. **Communicate:** generate this report, output tables, and five figures from the same R functions.
+
+Missing date/borough complaint groups are filled with zero only after the complete aggregate query is validated against its independent total. Missing temperature observations remain missing. Unknown boroughs are retained as `UNSPECIFIED` and included in citywide totals.
+
+NOAA quality attributes contain a quality flag in their second comma-separated field. A nonblank quality flag excludes that temperature value. The temperature measure is:
+
+\[
+T_{midpoint} = \frac{T_{max} + T_{min}}{2}.
+\]
+
+This is an approximation based on daily extremes, not an observed 24-hour average. NYC creation timestamps are treated as local calendar dates; floating timestamps are not shifted to UTC before joining.
+
+### Data validation
+
+```{r}
+#| label: tbl-quality
+#| tbl-cap: "Coverage and source reconciliation"
+knitr::kable(p$data$coverage, col.names = c("Check", "Value"), format.args = list(big.mark = ","))
+```
+
+The pipeline stops for a checksum mismatch, unexpected schema, duplicate join keys, invalid counts, inconsistent temperatures, calendar gaps, or a discrepancy between summed daily counts and the independent source total. It produced **`r s$days` daily rows**, of which **`r s$complete_days`** have complete temperature observations.
+
+### Descriptive statistics
+
+```{r}
+#| label: tbl-descriptive
+#| tbl-cap: "Summary of the study season"
+descriptive <- data.frame(
+  Measure = c("Total requests", "Mean requests per day", "Median requests per day",
+              "Minimum requests per day", "Maximum requests per day",
+              "Lowest temperature midpoint (C)", "Highest temperature midpoint (C)"),
+  Value = c(s$total_requests, s$daily_mean, s$daily_median, s$daily_min,
+            s$daily_max, s$temperature_min_c, s$temperature_max_c)
+)
+knitr::kable(descriptive, digits = 1, format.args = list(big.mark = ","))
+```
+
+```{r}
+#| label: fig-distribution
+#| fig-cap: "Daily request distribution. Uneven volume motivates a rank-based association measure."
+#| fig-alt: "Histogram of daily heating and hot-water complaint counts."
+p$plots$distribution
+```
+
+## Analysis and results
+
+### Seasonal pattern
+
+```{r}
+#| label: fig-timeline
+#| fig-height: 6
+#| fig-cap: "Daily complaint counts and temperature on aligned dates, with separate vertical scales."
+#| fig-alt: "Two aligned line charts showing daily requests and daily temperature across the study season."
+p$plots$timeline
+```
+
+The season contains **`r fmt(s$total_requests)` requests**. Daily volume ranges from **`r fmt(s$daily_min)`** to **`r fmt(s$daily_max)`**, with a median of **`r fmt(s$daily_median)`**. Variation over the season means a single average does not describe the full workload.
+
+### Temperature and complaint volume
+
+Spearman correlation measures whether days with higher temperatures generally have higher or lower complaint ranks. It is useful here because it does not require a linear relationship or normally distributed complaint counts. The citywide daily observations are the analysis units; borough rows are not treated as independent copies of the same weather observation.
+
+```{r}
+#| label: fig-scatter
+#| fig-cap: "The observed association between daily temperature midpoint and citywide request counts."
+#| fig-alt: "Scatterplot of temperature midpoint against daily citywide complaint volume."
+p$plots$scatter
+```
+
+The observed Spearman correlation is **`r num(s$spearman_rho)`**. Within this season, days with **`r direction` temperatures** tend to have higher reported complaint counts. This describes an association and does not identify a causal temperature effect.
+
+For a descriptive contrast, the next table compares days below and above a 5 C midpoint. This is a convenient summary threshold, not a legal standard, causal cutoff, or data-optimized threshold.
+
+```{r}
+#| label: tbl-bands
+#| tbl-cap: "Complaint volume by temperature band"
+knitr::kable(p$results$bands, digits = 1,
+             col.names = c("Temperature band", "Days", "Median requests", "Mean requests"))
+```
+
+### Beyond-class technique: block bootstrap
+
+Daily observations can remain related across several days. The lag-one autocorrelation in complaint volume is **`r num(s$complaint_lag1_acf)`**, so an ordinary independent-day significance test would overlook temporal dependence.
+
+As an additional technique, I use [`boot::tsboot()`](https://stat.ethz.ch/R-manual/R-devel/library/boot/html/tsboot.html) to resample paired temperature/count observations in contiguous blocks. The primary block length is seven days, with three- and fourteen-day sensitivity checks. Each uses 2,000 replicates and a recorded seed. The 2.5th and 97.5th percentiles form an exploratory 95% bootstrap interval.
+
+```{r}
+#| label: tbl-bootstrap
+#| tbl-cap: "Sensitivity of the resampling interval to block length"
+knitr::kable(p$results$intervals, digits = 3,
+             col.names = c("Block length (days)", "Replicates", "Correlation", "Lower", "Upper"))
+```
+
+```{r}
+#| label: fig-uncertainty
+#| fig-cap: "Exploratory bootstrap intervals using three block lengths."
+#| fig-alt: "Three horizontal intervals around the observed Spearman correlation, one for each block length."
+p$plots$uncertainty
+```
+
+The seven-day interval is **[`r num(ci7$lower)`, `r num(ci7$upper)`]**. Blocks preserve short runs of observations, but resampling the full season does not remove seasonal trends or establish stationarity. These intervals are exploratory uncertainty summaries, not a guarantee of calibrated population coverage or evidence of causation.
+
+As a separate sensitivity check, I rank each variable, regress each rank on calendar-month indicators, and correlate the residuals. This removes month-specific average rank differences. The resulting **month-adjusted rank correlation is `r num(s$month_adjusted_rank_correlation)`**. It helps check whether the pattern remains within calendar months, while leaving unmeasured confounding and finer seasonal structure unresolved.
+
+### Borough context
+
+```{r}
+#| label: fig-borough
+#| fig-cap: "Borough totals measure reported request volume, not household-level risk."
+#| fig-alt: "Horizontal bar chart comparing total reported requests across boroughs."
+p$plots$borough
+```
+
+```{r}
+#| label: tbl-borough
+#| tbl-cap: "Borough counts and shares of citywide requests"
+knitr::kable(p$results$borough_totals, digits = 1,
+             col.names = c("Borough", "Requests", "Share (%)"),
+             format.args = list(big.mark = ","))
+```
+
+**`r top_borough`** has the largest reported total in the source snapshot. Borough counts reflect housing stock, reporting behavior, and repeated requests as well as service problems. They cannot establish which borough has the highest rate of affected households without an appropriate denominator and further investigation.
+
+## Challenge and solution
+
+**Challenge:** joining service requests to weather can silently multiply records, lose dates, or mistake missing observations for zero. Downloading the full 311 table also creates unnecessary size and truncation risks.
+
+**Solution implemented:** aggregate distinct request identifiers at the source, reconcile against a separate total query, construct a complete calendar, enforce unique weather dates and one-to-one joins, retain unknown boroughs, and keep missing weather separate from zero complaints. Checksum validation also prevents an unnoticed source-file edit from changing the analysis.
+
+## Conclusions and limitations
+
+1. The study documents **`r fmt(s$total_requests)` reported requests** across **`r s$days` days**, with substantial variation in daily volume.
+2. The observed daily temperature-volume association is **`r num(s$spearman_rho)`**. The month-adjusted rank result of **`r num(s$month_adjusted_rank_correlation)`** provides additional context for interpreting the seasonal pattern.
+3. The seven-day block-resampling interval is **[`r num(ci7$lower)`, `r num(ci7$upper)`]**. Its interpretation remains limited by the single-season design and seasonal nonstationarity.
+4. Borough totals describe the distribution of reported workloads. They do not measure population-adjusted housing risk.
+
+The results can inform discussion of when reported demand is higher. Establishing a staffing rule or forecasting future requests would require additional seasons and an evaluation on held-out dates.
+
+Important limitations include repeated requests from the same location, differences in residents' reporting behavior, possible later revisions to 311 records, the combined heat/hot-water category, and the use of one outdoor station for the entire city. Daily observation windows in NOAA data may also differ from NYC service-request calendar boundaries. The combined category prevents isolating heating-only failures. Weather, housing characteristics, weekday effects, and season can move together, so the analysis supports association rather than causation.
+
+## Reproducing the project
+
+Install R and Quarto, then run these commands from the extracted project folder:
+
+```bash
+Rscript --vanilla scripts/00-setup.R
+Rscript --vanilla scripts/02-build.R
+Rscript --vanilla scripts/03-verify.R
+quarto render
+```
+
+Package installation needs internet access. After setup, the build, verification, and render use the submitted snapshots and do not call the source APIs. No `.RData` file, API key, personal data directory, or manually prepared processed dataset is required. The processed data and output tables are regenerated from the raw source files.
+
+To deliberately refresh the sources, run `Rscript --vanilla scripts/01-acquire.R --refresh`, then rebuild and rerender. Because official records can be revised, refreshed results may differ from the submitted snapshot. See `README.md`, `DATA-DICTIONARY.md`, and `renv.lock` for setup, field definitions, and package versions.
+
+### Core analysis code
+
+The full functions are in `R/pipeline.R`. This excerpt shows the actual correlation and block-bootstrap calculations:
+
+```{r}
+#| label: analysis-code
+#| eval: false
+paired <- as.matrix(city[c("temp_mid_c", "complaints")])
+statistic <- function(x) {
+  keep <- complete.cases(x)
+  cor(x[keep, 1], x[keep, 2], method = "spearman")
+}
+set.seed(607 + 7)
+b <- boot::tsboot(paired, statistic = statistic,
+                  R = 2000, l = 7, sim = "fixed", endcorr = TRUE)
+quantile(b$t, c(0.025, 0.975))
+```
+
+### References and acknowledgments
+
+- NYC Open Data. [311 Service Requests from 2020 to Present](https://data.cityofnewyork.us/Social-Services/311-Service-Requests-from-2020-to-Present/erm2-nwe9). Official source data.
+- NOAA NCEI. [Daily Summaries](https://www.ncei.noaa.gov/access/search/data-search/daily-summaries/) and [Access Data Service documentation](https://www.ncei.noaa.gov/access/search/documentation/data-service/). Official weather observations and export documentation.
+- Socrata. [Query documentation](https://dev.socrata.com/docs/queries/). Source-side aggregation.
+- R `boot` documentation. [`tsboot`: Bootstrapping of Time Series](https://stat.ethz.ch/R-manual/R-devel/library/boot/html/tsboot.html). Block-resampling method; references include Kunsch (1989).
+- AI assistance was used to help draft, implement, and check this project. The submitting author should review all code, verify its results, and explain the submitted work in accordance with course policy.
+
+### Session information
+
+```{r}
+#| label: session-info
+sessionInfo()
+```
