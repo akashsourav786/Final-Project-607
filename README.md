@@ -103,4 +103,4 @@ Assertions check source hashes, schemas, query truncation, date ranges, unique j
 
 Source URLs, retrieval times, filters, and SHA-256 hashes are in `data/raw/manifest.json`. The project redistributes a small aggregate public-data extract without addresses. Source providers retain their applicable terms; no ownership of their data is claimed.
 
-AI assistance was used to help draft, implement, and check the project. The submitting author should review and understand all code, verify the results, and follow the course's attribution policy.
+AI assistance was used to help draft, implement, and check the project. 
